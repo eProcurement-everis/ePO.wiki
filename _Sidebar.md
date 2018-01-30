@@ -1,9 +1,15 @@
 O3PO:
 
+1. Methodology
+
+2. Tools
+
+3. Conceptual Data Model
+
+4. Other:
+
 * [Log Book](https://github.com/eProcurement-everis/O3PO/wiki/Log-Book)
 
 * [Results](https://github.com/eProcurement-everis/O3PO/wiki/Results)
-
-* [Action Points](https://github.com/eProcurement-everis/O3PO/wiki/Action-Points)
 
 * [Decisions](https://github.com/eProcurement-everis/O3PO/wiki/Decisions)
