@@ -6,10 +6,10 @@
 * The tools that will be used in each phase of the methodology have also been defined;
 * The resources necessary to carry it out have been identified;
 * We have started to work in parallel: 
- * The data entry dictionary:
-  * Design;
-  * Implementation.
- * We added a new column in the excel spreadsheet: EquivalentClasses.
+  * The data entry dictionary:
+    * Design;
+    * Implementation.
+  * We added a new column in the excel spreadsheet: EquivalentClasses.
 
 ## Action Points
 1. To create a Github account to support the project management (done);
