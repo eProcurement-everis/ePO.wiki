@@ -1,4 +1,4 @@
-# 20180130
+# 20180130 Tu
 
 ## Activity History
 
