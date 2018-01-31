@@ -25,7 +25,7 @@
 |---|To compare the O3PO ontology with the conceptual model|To do|---|
 |NDN, LBP|To look out for a definition of procurement procedure|To do|---|
 |EST|To send an email to Cécile about the (model de contractació)|Doing|---|
-|MFS|To verify if there is any existing code list that includes the values: emergency, urgency and normal|Doing|---|
+|MFS|To verify if there is any existing code list that includes the values: emergency, urgency and normal|Done|20180131|
 
 ***
 ***
