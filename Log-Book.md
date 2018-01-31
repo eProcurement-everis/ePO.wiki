@@ -1,6 +1,6 @@
 # 20180130
 
-## Activities History
+## Activity History
 
 * The methodology of the project has been defined, that is, how it/we will work from now on;
 * The tools that will be used in each phase of the methodology have also been defined;
