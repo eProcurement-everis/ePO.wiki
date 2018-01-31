@@ -26,3 +26,15 @@
 |NDN, LBP|To look out for a definition of procurement procedure|To do|---|
 |EST|To send an email to Cécile about the (model de contractació)|Doing|---|
 |MFS|To verify if there is any existing code list that includes the values: emergency, urgency and normal|Doing|---|
+
+***
+
+# 20180131 We
+
+## Activity History
+
+
+## Action Points
+
+
+## Decisions
