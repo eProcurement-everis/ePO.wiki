@@ -1,1 +1,3 @@
-Decisions made so far
+| DATE (YYYYMMDD)| DECISIONS|
+| ----- | ---- |
+| 20180130 | CONTENIDO COLUMNA 2 |
