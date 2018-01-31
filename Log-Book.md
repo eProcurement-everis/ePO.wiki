@@ -28,13 +28,28 @@
 |MFS|To verify if there is any existing code list that includes the values: emergency, urgency and normal|Doing|---|
 
 ***
+***
+
 
 # 20180131 We
 
 ## Activity History
 
+* We have worked in parallel: 
+  * The data entry dictionary (DED):
+    * Design;
+    * Implementation;
+    * We modified a few definitions;
+    * We designed a new DED format. Instead of being sorted alphabetically, it is sorted by classes followed by their properties.
+  * We added new columns:
+    * Literal Type;
+    * Object Type;
+    * Axyom.
+* We defined a new structure for the Github;
+
+
+
 
 ## Action Points
 
 
-## Decisions
