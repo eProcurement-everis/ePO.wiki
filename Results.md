@@ -1,3 +1,1 @@
-| Result| Location|
-| ----- | ---- |
-| blablabla | blablabla |
+Results obtained so far.
