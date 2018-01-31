@@ -1,9 +1,15 @@
 # 20180130
 
+## Activities History
+
 * The methodology of the project has been defined, that is, how it/we will work from now on;
 * The tools that will be used in each phase of the methodology have also been defined;
 * The resources necessary to carry it out have been identified;
-* We have started to work on the analysis phase.
+* We have started to work in parallel: 
+ * The data entry dictionary:
+  * Design;
+  * Implementation.
+ * We added a new column in the excel spreadsheet: EquivalentClasses.
 
 ## Action Points
 1. To create a Github account to support the project management (done);
@@ -18,6 +24,6 @@
 10. To send an email to Cécile about the (model de contractació);
 11. To verify if there is any existing code list that includes the values: emergency, urgency and normal - (Maria).
 
-## Decision
-* To add a new column in the excel spreadsheet: Synonyms.
+## Decisions
+
 * To decide whether "Document" is included in the eProcurement ontology or not.
