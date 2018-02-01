@@ -20,10 +20,8 @@
 |EST|To ask for the license of the Enterprise Architect and install it|Done|20180131|
 |---|To recover use cases from CENBII|Doing|---|
 |NDN, LBP|To expand the list of information requirements with the use case about transparency and journalism (UC1)|Doing|---|
-|MFS|To implement the conceptual model of the previous version of the ontology to the enterprise architect|To do|---|
 |---|To export the new conceptual model to OWL|To do|---|
 |---|To compare the O3PO ontology with the conceptual model|To do|---|
-|NDN, LBP|To look out for a definition of procurement procedure|To do|---|
 |EST|To send an email to Cécile about the (model de contractació)|Doing|---|
 |MFS|To verify if there is any existing code list that includes the values: emergency, urgency and normal|Done|20180131|
 
