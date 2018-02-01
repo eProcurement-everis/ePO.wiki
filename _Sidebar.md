@@ -2,7 +2,7 @@ O3PO:
 
 1. [Methodology](https://github.com/eProcurement-everis/O3PO/wiki/Methodology)
 
-2. Tools
+2. [Tools](https://github.com/eProcurement-everis/O3PO/wiki/Tools)
 
 3. Conceptual Data Model
 
