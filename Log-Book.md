@@ -45,9 +45,3 @@
     * Axyom.
 * We defined a new structure for the Github;
 
-
-
-
-## Action Points
-
-
