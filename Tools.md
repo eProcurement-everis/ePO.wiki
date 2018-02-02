@@ -17,7 +17,7 @@ The purpose of using **Github** is to control the progress of the project. This 
 * **Project**: After each working day, we write down the action points to do for each member of the group. These action points are classified by the following labels: to do, in progress, done.  For more information visit: [Projects](https://github.com/eProcurement-everis/O3PO/projects/3) 
 * **Wiki**: contains project management information such as: the methodology, the tools, the conceptual model, the project log book, the results and the decisions. For further information of each section see: [Wiki](https://github.com/eProcurement-everis/O3PO/wiki)
 
-**Enterprise Architect** is used to model the Conceptual Data Model. The purpose of this tool is to obtain a graphic representation of the Business Terms (BT) and all their relations established in the DED. The following picture shows/represent…
+**Enterprise Architect** is used to model the Conceptual Data Model. The purpose of this tool is to obtain a graphic representation of the Business Terms (BT) and all their relations established in the DED. The following picture shows/represents…
 
 (SCREENSHOT EA)
 
