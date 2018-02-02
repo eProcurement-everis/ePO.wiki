@@ -27,5 +27,4 @@ The purpose of using **Github** is to control the progress of the project. This 
 
 Finally, the purpose of using **Zotero** is to gather all information resources used along the project, i.e. the bibliography. The following picture shows the resources used so far and its structure in Zotero:
 
-(SCREENSHOT ZOTERO) 
-
+![Zotero.org](https://github.com/eProcurement-everis/O3PO/blob/master/05_Implementation/art/O3PO%20-%20Zotero.jpg)
