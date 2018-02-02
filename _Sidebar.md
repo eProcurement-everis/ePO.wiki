@@ -6,7 +6,7 @@ O3PO:
 
 3. Conceptual Data Model
 
-4. Other:
+4. Project management:
 
 * [Log Book](https://github.com/eProcurement-everis/O3PO/wiki/Log-Book)
 
