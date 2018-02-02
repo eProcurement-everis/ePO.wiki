@@ -7,7 +7,7 @@ The following table shows the set of tools that will be used during the developm
 | Github | X | | | Analysis, Design, Implementation|
 | Enterprise Architect | X | X | X | Design |
 | Vocbench | X | X | | Implementation |
-| Protégé | X | | | Implementation |
+| Protégé | | X | | Implementation |
 | Zotero | X | | X | Analysis, Design, Implementation|
 
 
