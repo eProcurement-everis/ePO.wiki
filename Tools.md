@@ -1,5 +1,3 @@
-## **(In progress...)**
-
 The following table shows the set of tools that will be used during the development of the project:  
 
 | TOOLS | COLLABORATIVE TOOLS | DEVELOPMENT TOOLS | DOCUMENTAL TOOLS | PHASE |
