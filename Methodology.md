@@ -1,6 +1,6 @@
 The aim of this document is to define the methodology of the O3PO project about the implementation of the e-Procurement Ontology – conceptual model evolution.
 
-The methodology is divided in three main phases: analysis, design and implementation. In order to get better results and work efficiently, we will work in parallel the three phases (see Figure 1: ePO Methodology).
+The methodology is divided in three main phases: analysis, design and implementation. In order to get better results and work efficiently, we will work in parallel the three phases (see below: Figure 1 - ePO Methodology).
 
 ![Figure 1. ePO Methodology](https://github.com/eProcurement-everis/O3PO/blob/master/05_Implementation/art/ePO%20Methodology.jpg)
 
