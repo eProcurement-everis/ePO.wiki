@@ -9,7 +9,7 @@ In addition, it must be said that the methodology will be based on [CEN BII Work
 
 ## 1. Analysis
 
-This phase works in parallel with the design phase and includes two main activities: the identification of resources needed and the development of the Data Entry Dictionary (DED).
+This phase works in parallel with the design phase and includes two main activities: the identification of resources needed and the development of the Data Entry Dictionary (see at: [DED](https://github.com/eProcurement-everis/O3PO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx)).
 
 The first activity is based on the identification of all resources needed to carry out the different parts of the project. This resources are the following:
 * The eProcurement Glossary: it will be used as an important input to create the DED;
