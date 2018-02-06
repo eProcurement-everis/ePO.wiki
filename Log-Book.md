@@ -45,3 +45,9 @@
     * Axyom.
 * We defined a new structure for the Github;
 
+***
+***
+
+# 20180206 Tu
+
+## Activity History
