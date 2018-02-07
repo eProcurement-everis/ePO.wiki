@@ -89,6 +89,7 @@
 | NAME | DESCRIPTION | STATUS | DUE DATE |
 | ----- | ----- | ----- | ----- |
 |ALL|To continue with analysis, design, implementation, and documentation.|In progress|-|
+|E3J|To review all the development as it is per today.|In progress|20180207|
 
 
 ***
