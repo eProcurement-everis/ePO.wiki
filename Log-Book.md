@@ -51,3 +51,20 @@
 # 20180206 Tu
 
 ## Activity History
+
+* Morning 0800 to 13000 hrs EST, MFS, NDN work together on DED, Analysis, EAP Desing and the TTL implementation development.
+* Afternoon 1400 to 1800 hrs.:
+** NDN works on DED definitions
+** LBP works on the bi-wikely ppt presentation
+** MFS works on the EAP, Protégé, Vocbench and OWL TTL
+** EST works on the next analysis aspects: Criterion, Lot and Procuring Entity, amognst other.
+
+## Action Points
+
+| NAME | DESCRIPTION | STATUS | DUE DATE |
+| ----- | ----- | ----- | ----- |
+|EST|To review NDN definitions |Done|20180207|
+-|
+
+***
+***
