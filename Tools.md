@@ -1,6 +1,6 @@
 The following table shows the set of tools that will be used during the development of the project:  
 
-| TOOLS | COLLABORATIVE TOOLS | DEVELOPMENT TOOLS | DOCUMENTAL TOOLS | PHASE |
+| TOOLS | COLLABORATIVE TOOLS | DEVELOPMENT TOOLS | DOCUMENTARY TOOLS | PHASE |
 | :-----: | :----: | :----: | :----: | :----: |
 | Github | X | | | Analysis, Design, Implementation|
 | Enterprise Architect | X | X | X | Design |
