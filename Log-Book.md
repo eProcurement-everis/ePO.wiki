@@ -64,7 +64,32 @@
 | NAME | DESCRIPTION | STATUS | DUE DATE |
 | ----- | ----- | ----- | ----- |
 |EST|To review NDN definitions |Done|20180207|
--|
+|LBP|To work on the bi-weekly presentation |Done|20180207|
+|MFS|To work on the design and implementation |Done|20180207|
+|NDN|To work on the definitions |Done|20180207|
+|
+
+***
+***
+
+# 20180207 We
+
+## Activity History
+
+* Morning 0800 to 13000 hrs EST, MFS, NDN work together on DED, Analysis, EAP Desing and the TTL implementation development.
+* Afternoon 1400 to 1800 hrs.:
+   * MFS works on the EAP, Protégé, Vocbench and OWL TTL   
+   * NDN works on DED definitions
+   * LBP works on the bi-wikely ppt presentation
+   * EST reviews DED, EAP, Protégé, Vocbench and OWL-Turtle with MFS  
+   * EST reviews Definitions by NDN
+
+## Action Points
+
+| NAME | DESCRIPTION | STATUS | DUE DATE |
+| ----- | ----- | ----- | ----- |
+|ALL|To continue with analysis, design, implementation, and documentation.|
+|
 
 ***
 ***
