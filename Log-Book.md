@@ -18,11 +18,11 @@
 |LBP|To create a Github account to support the project management |Done|20180131|
 |LBP|To create a Zotero account to manage all resources that have been used|Done|20180131|
 |EST|To ask for the license of the Enterprise Architect and install it|Done|20180131|
-|---|To recover use cases from CENBII|Doing|---|
-|NDN, LBP|To expand the list of information requirements with the use case about transparency and journalism (UC1)|Doing|---|
+|---|To recover use cases from CENBII|In progress|---|
+|NDN, LBP|To expand the list of information requirements with the use case about transparency and journalism (UC1)|In progress|---|
 |---|To export the new conceptual model to OWL|To do|---|
 |---|To compare the O3PO ontology with the conceptual model|To do|---|
-|EST|To send an email to Cécile about the (model de contractació)|Doing|---|
+|EST|To send an email to Cécile about the (model de contractació)|In progress|---|
 |MFS|To verify if there is any existing code list that includes the values: emergency, urgency and normal|Done|20180131|
 
 ***
@@ -88,8 +88,8 @@
 
 | NAME | DESCRIPTION | STATUS | DUE DATE |
 | ----- | ----- | ----- | ----- |
-|ALL|To continue with analysis, design, implementation, and documentation.|
-|
+|ALL|To continue with analysis, design, implementation, and documentation.|In progress|-|
+
 
 ***
 ***
