@@ -14,15 +14,13 @@
 
 ### **Scope**
 
-[**Use case 1: Data journalism**](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-1-Data-journalism)
+* [**Use case 1: Data journalism**](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-1-Data-journalism)
 
-**Information Requirements**
+* **Information Requirements** (available soon)
 
-* Information Requirements (available soon)
+* **Conceptual Model** (available soon)
 
-**Conceptual Model** (available soon)
-
-**Mapping of the conceptual data entities to OWL** (available soon)
+* **Mapping of the conceptual data entities to OWL** (available soon)
 
 ### **Project management**
 
