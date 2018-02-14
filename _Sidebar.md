@@ -6,8 +6,6 @@
 
 ## [**ePO - v2.0.0**](https://github.com/eProcurement-everis/O3PO/wiki)
 
-### [**Home**](https://github.com/eProcurement-everis/O3PO/wiki/HOME)
-
 ### [**Methodology**](https://github.com/eProcurement-everis/O3PO/wiki/Methodology)
 
 * [Methodology](https://github.com/eProcurement-everis/O3PO/wiki/Methodology)
@@ -38,9 +36,7 @@
 
 ***
 
-## [**ePO - v1.00**](https://github.com/eprocurementontology/eprocurementontology/wiki)
-
-[**Home**](https://github.com/eProcurement-everis/O3PO/wiki/Home_v100)
+## [**ePO - v1.00**](https://github.com/eProcurement-everis/O3PO/wiki/Home_v100)
 
 [**Use Cases**](https://github.com/eProcurement-everis/O3PO/wiki/Use-Cases)
 
