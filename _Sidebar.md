@@ -14,7 +14,7 @@
 
 ### **Scope**
 
-[**Use case 1: Data journalism**](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-1%3A-Data-journalism)
+[**Use case 1: Data journalism**](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-1-Data-journalism)
 
 **Information Requirements**
 
@@ -40,11 +40,11 @@
 
 [**Use Cases**](https://github.com/eProcurement-everis/O3PO/wiki/Use-Cases)
 
-* [Use case 1: Data journalism](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-1%3A-Data-journalism)
+* [Use case 1: Data journalism](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-1-Data-journalism)
 
-* [Use Case 2: Automated matchmaking of procured services and products with businesses](https://github.com/eProcurement-everis/O3PO/wiki/Use-Case-2%3A-Automated-matchmaking-of-procured-services-and-products-with-businesses)
+* [Use Case 2: Automated matchmaking of procured services and products with businesses](https://github.com/eProcurement-everis/O3PO/wiki/Use-Case-2-Automated-matchmaking-of-procured-services-and-products-with-businesses)
 
-* [Use case 3: Verifying VAT payments on intracommunity service provision](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-3%3A-Verifying-VAT-payments-on-intracommunity-service-provision)
+* [Use case 3: Verifying VAT payments on intracommunity service provision](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-3-Verifying-VAT-payments-on-intracommunity-service-provision)
 
 * [Add a new use case](https://github.com/eProcurement-everis/O3PO/wiki/Add-a-new-use-case)
 
