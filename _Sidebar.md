@@ -20,10 +20,6 @@
 
 * Information Requirements (available soon)
 
-**Glossary**  
-
-* [eProcurement Glossary](https://github.com/eProcurement-everis/O3PO/wiki/eProcurement-Glossary)
-
 **Conceptual Model** (available soon)
 
 **Mapping of the conceptual data entities to OWL** (available soon)
