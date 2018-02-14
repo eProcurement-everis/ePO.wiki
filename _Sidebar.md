@@ -6,7 +6,7 @@
 
 ## [**ePO - v2.0.0**](https://github.com/eProcurement-everis/O3PO/wiki)
 
-### [**Methodology**](https://github.com/eProcurement-everis/O3PO/wiki/Methodology)
+### **Methodology**
 
 * [Methodology](https://github.com/eProcurement-everis/O3PO/wiki/Methodology)
 
