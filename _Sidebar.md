@@ -1,6 +1,6 @@
 ## **Glossary**  
 
-* [eProcurement Glossary](https://github.com/eProcurement-everis/O3PO/wiki/eProcurement-Glossary)
+* [EU eProcurement Glossary](https://github.com/eProcurement-everis/O3PO/wiki/eProcurement-Glossary)
 
 ***
 
@@ -14,7 +14,7 @@
 
 ### **Scope**
 
-* [**Use case 1: Data journalism**](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-1-Data-journalism)
+* [**Use case 1: Data journalism and transparency**](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-1-Data-journalism)
 
 * **Information Requirements** (available soon)
 
