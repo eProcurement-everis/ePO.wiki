@@ -25,6 +25,8 @@
 
 ### **Project management**
 
+* Governance and Roles 
+
 * [Methodology](https://github.com/eProcurement-everis/O3PO/wiki/Methodology)
 
 * [Tools](https://github.com/eProcurement-everis/O3PO/wiki/Tools)
