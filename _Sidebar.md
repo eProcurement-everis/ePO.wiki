@@ -6,11 +6,8 @@
 
 ## [**ePO - v2.0.0**](https://github.com/eProcurement-everis/O3PO/wiki)
 
-### **Methodology**
+### **Specification Document**
 
-* [Methodology](https://github.com/eProcurement-everis/O3PO/wiki/Methodology)
-
-* [Tools](https://github.com/eProcurement-everis/O3PO/wiki/Tools)
 
 ### **Scope**
 
@@ -27,6 +24,10 @@
 * [Decisions](https://github.com/eProcurement-everis/O3PO/wiki/Decisions)
 
 ### **Project management**
+
+* [Methodology](https://github.com/eProcurement-everis/O3PO/wiki/Methodology)
+
+* [Tools](https://github.com/eProcurement-everis/O3PO/wiki/Tools)
 
 * [Results](https://github.com/eProcurement-everis/O3PO/wiki/Results)
 
