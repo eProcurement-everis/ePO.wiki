@@ -22,11 +22,13 @@
 
 * **Mapping of the conceptual data entities to OWL** (available soon)
 
+## **Development**
+
+* [Decisions](https://github.com/eProcurement-everis/O3PO/wiki/Decisions)
+
 ### **Project management**
 
 * [Results](https://github.com/eProcurement-everis/O3PO/wiki/Results)
-
-* [Decisions](https://github.com/eProcurement-everis/O3PO/wiki/Decisions)
 
 ***
 
