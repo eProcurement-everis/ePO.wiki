@@ -48,7 +48,7 @@
 
 ## [**ePO - v1.00**](https://github.com/eProcurement-everis/ePO/wiki/Home_v100)
 
-[**Use Cases**](https://github.com/eProcurement-everis/ePO/wiki/Use-Cases)
+**Use Cases**
 
 * [Use case 1: Data journalism](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1-Data-journalism)
 
