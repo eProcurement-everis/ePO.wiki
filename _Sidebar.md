@@ -46,7 +46,7 @@
 
 ***
 
-## [**ePO - v1.00**](https://github.com/eProcurement-everis/ePO/wiki/Home_v100)
+## [**ePO - v1.00**](https://github.com/eProcurement-everis/ePO/wiki/Welcome-to-the-ePO-v1.00-Wiki!)
 
 **Use Cases**
 
