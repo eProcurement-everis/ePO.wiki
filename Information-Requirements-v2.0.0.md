@@ -36,5 +36,6 @@ One way of listing this information is using a table (in a spread-sheet, for exa
 
 * **D - "Examples**": When considered useful to better illustrate the concept, this column contains examples. Concept definitions SHOULD not contain examples (hence the [ISO 11179-3:2015](https://infostore.saiglobal.com/Store/Details.aspx?ProductID=1777745) defines a special field for documenting the examples for data elements that may be registered for automatic discovery and reuse). 
 
+* **E - "Comments**: notes and observations by the analysts that may be relevant at design time; e.g. "Buyer Category - This make sense especially, but perhaps not uniquelly, in the case of Framework Agreements where the Buyer can have an "Added Category"; or "Buyer Role - Two roles identified so far: "Central Purchasing Body" and "Buyer On Behalf Of Other Procuring Entities", etc.)
 
 
