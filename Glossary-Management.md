@@ -42,7 +42,15 @@ _Example_:
 
 _You can either_:
 
-1. Search for issues labelled with "glossary":
+1. Search for issues labelled with "glossary"
+
+* Click on "Labels":
+
+![Searching labels](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/GlossarySearchingByLabel_1.png)
+
+* Click on "glossary":
+
+![List of labels](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ListOfLabels.png)
 
 2. Search for issues the title of which contain the word "GLOSSARY" followed by the text representing the concept:
 
