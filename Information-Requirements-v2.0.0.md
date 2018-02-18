@@ -16,6 +16,21 @@ The outcome of the task "Information Requirements Elicitation" are namely two ar
 
 2. The _**Data Elements Dictionary (DED v2.0.0)**_: a spread-sheet where the Use Case information requirements are broken down into more detailed information requirements, axyoms, business rules and annotations resulting from the analysis.
 
-## The Data Elements Dictionary
+## The Data Elements Dictionary (DED v2.0.0)
+
+Information Analysts need to, based on each information requirement, make decisions like determining whether an element is an entity representing a "_**class**_" of objects or a basic "_**attribute**_" of the class, and per each attribute identify the type value that should be expected for that attribute (e.g. a code, an identifier, a date, a time, a text, etc.).
+
+Classes in turn are linked amongst themselves and those links are to be represented with "_**properties**_" that need to be identified with a name (a term), and defined properly based on constraints (e.g. "_**cardinality**_"), "_**axioms*_ (e.g. "class A is equivalent to class B"), or "_**business rules**_ (e.g. "If the Procurement Procedure is divided into Lots then this element is mandatory)".
+
+One way of listing this information is using a table (in a spread-sheet, for example) with the following columns and rows:
+
+**Columns**:
+
+* A - "IR#ID": reserved to link each entry of the Dictionary (each element) with the general or concrete information requirement that generated the class, attribute or property;
+* B - "ePO Business Term": contains a label in English ("the term") assigned by the analysts to each class or property of the Dictionary. This term is, in principle, taken from the [ePO Glossary]().
+
+
+
+ needs to be analysed and decisions need The DED, or the Dictionary in short, is used as an instrument to identify the type of each datum that 
 
 ![ePO DED](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ePO_DED.png)
