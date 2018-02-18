@@ -2,7 +2,7 @@
 
 This version 2.0.0 of the ePO takes the following inputs for the elicitation of information requirements, axioms and business rules:
 
-1. The _**Use Case 1 defined in version 1.00**_, "Journalism"; and
+1. The _**Use Case 1 defined in version 1.00**_, [Data Journalism](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1-Data-journalism); and
 2. The _**Standards, business needs and Legislation**_ studied in the previous versions, plus the most recent developments;
 3. The _**EU eProcurement Glossary**_, maintained by the ePO Working group; see [Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary) and [Glossary Management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management).
 
@@ -28,9 +28,11 @@ One way of listing this information is using a table (in a spread-sheet, for exa
 
 **Columns**:
 
-* **A - "IR#ID"**: reserved to link each entry of the Dictionary (each element) with the general or concrete information requirement that generated the class, attribute or property;
+* **A - "IR#ID"**: Reserved to link each entry of the Dictionary (each element) with the general or concrete information requirement that generated the class, attribute or property;
 
-* **B - "ePO Business Term"**: contains a label in English ("the term") assigned by the analysts to each class or property of the Dictionary. This term is, in principle, taken from the [ePO Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary). However the analysts sometimes decide to shorten the text (the label) of the term by combining differently the words of the term or by eliminating some words (e.g. "Access Tool URI" instead of "URI of the Access Tool"). The reason for this is that at desing and implementation time the name of the classes and properties need to be simple and yet self-explanatory. When this happens, the rewording MUST be agreed with the Working Group.
+* **B - "ePO Business Term"**: Contains a label in English ("the term") assigned by the analysts to each class or property of the Dictionary. A _**term is a set of one or more words that represent a concept**_. **All the concepts of the ePO Ontology are defined in the [ePO Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary)**. Hence each term in the DED is, in principle, taken from the Glossary. However the analysts sometimes decide to shorten the text (the label) of the term by combining differently the words of the term or by eliminating some words (e.g. "Access Tool URI" instead of "URI of the Access Tool"). The reason for this is that at desing and implementation time the name of the classes and properties need to be simple and yet self-explanatory. When this happens, the rewording MUST be agreed with the Working Group.
+
+* **C - "Concept Definition"**: The definition of each concept as it appears in the ePO Glossary.
 
 
 
