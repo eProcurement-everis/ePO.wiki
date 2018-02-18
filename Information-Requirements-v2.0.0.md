@@ -24,13 +24,13 @@ Classes in turn are linked amongst themselves and those links are to be represen
 
 One way of listing this information is using a table (in a spread-sheet, for example) with the following columns and rows:
 
+![ePO DED](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ePO_DED.png)
+
 **Columns**:
 
-* A - "IR#ID": reserved to link each entry of the Dictionary (each element) with the general or concrete information requirement that generated the class, attribute or property;
-* B - "ePO Business Term": contains a label in English ("the term") assigned by the analysts to each class or property of the Dictionary. This term is, in principle, taken from the [ePO Glossary]().
+* **A - "IR#ID"**: reserved to link each entry of the Dictionary (each element) with the general or concrete information requirement that generated the class, attribute or property;
+
+* **B - "ePO Business Term"**: contains a label in English ("the term") assigned by the analysts to each class or property of the Dictionary. This term is, in principle, taken from the [ePO Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary). However the analysts sometimes decide to shorten the text (the label) of the term by combining differently the words of the term or by eliminating some words (e.g. "Access Tool URI" instead of "URI of the Access Tool"). The reason for this is that at desing and implementation time the name of the classes and properties need to be simple and yet self-explanatory. When this happens, the rewording MUST be agreed with the Working Group.
 
 
 
- needs to be analysed and decisions need The DED, or the Dictionary in short, is used as an instrument to identify the type of each datum that 
-
-![ePO DED](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ePO_DED.png)
