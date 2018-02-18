@@ -18,4 +18,4 @@ The outcome of the task "Information Requirements Elicitation" are namely two ar
 
 ## The Data Elements Dictionary
 
-![Data Elements Dictionary](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/InformationRequirementsAndDED.png)
+![ePO DED](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ePO_DED.png)
