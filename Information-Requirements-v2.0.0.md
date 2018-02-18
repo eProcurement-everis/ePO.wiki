@@ -7,7 +7,7 @@ This version 2.0.0 of the ePO takes the following inputs for the elicitation of 
 
 ![Information Requirements and DED](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/InformationRequirementsAndDED.png)
 
-As explained in the specification documentation, the developments in v2.0.0 focuses on two modules of the e-Tendering: e-Notification and e-Access.
+As explained in the [specification document](https://eprocurement-everis.github.io/#epo-v-20-0-objectives-and-scope), the developments in v2.0.0 focuses on two modules of the e-Tendering: e-Notification and e-Access.
 
 The outcome of the task "Information Requirements Elicitation" are namely two artefacts:
 
