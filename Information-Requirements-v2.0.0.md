@@ -5,7 +5,7 @@ This version 2.0.0 of the ePO takes the following inputs for the elicitation of 
 1. The _Use Case 1 defined in version 1.00_, "Journalism"; and
 2. The _Standards, business needs and Legislation_ studied in the previous versions, plus the most recent developments;
 
-![Information Requirements and DED](https://eprocurement-everis.github.io/images/v2.0.0-Scope.png)
+![Information Requirements and DED](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/InformationRequirementsAndDED.png)
 
 As explained in the specification documentation, the developments in v2.0.0 focuses on two modules of the e-Tendering: e-Notification and e-Access.
 
