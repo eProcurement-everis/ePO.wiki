@@ -20,7 +20,7 @@ The outcome of the task "Information Requirements Elicitation" are namely two ar
 
 Information Analysts need to, based on each information requirement, make decisions like determining whether an element is an entity representing a "_**class**_" of objects or a basic "_**attribute**_" of the class, and per each attribute identify the type value that should be expected for that attribute (e.g. a code, an identifier, a date, a time, a text, etc.).
 
-Classes in turn are linked amongst themselves and those links are to be represented with "_**properties**_" that need to be identified with a name (a term), and defined properly based on constraints (e.g. "_**cardinality**_"), "_**axioms*_ (e.g. "class A is equivalent to class B"), or "_**business rules**_ (e.g. "If the Procurement Procedure is divided into Lots then this element is mandatory)".
+Classes in turn are linked amongst themselves and those links are to be represented with "_**properties**_" that need to be identified with a name (a term), and defined properly based on constraints (e.g. "_**cardinality**_"), "_**axioms**_ (e.g. "class A is equivalent to class B"), or "_**business rules**_ (e.g. "If the Procurement Procedure is divided into Lots then this element is mandatory)".
 
 One way of listing this information is using a _**Data Elements Dictionary**_, a table with the following columns and rows:
 
