@@ -53,7 +53,9 @@ _You can either_:
 
 ![List of labels](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ListOfLabels.png)
 
-2. Search for issues the title of which contain the word "GLOSSARY" followed by the text representing the concept:
+2. Search for issues the title of which contain the word "GLOSSARY", optionally followed by the text representing the concept. This will filter the list of issues containing the text introduced in the search field:
+
+![Filtered search](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/IssueSearchByFilteredNamed.png)
 
 
 
