@@ -8,7 +8,8 @@
 
 ### **Specification**
 
-* [**Online documentation**](https://eprocurement-everis.github.io/) (in progress...)
+* [**Online documentation**](https://eprocurement-everis.github.io/) 
+(in progress...)
 * **PDF version 
 
 ### **Scope**
