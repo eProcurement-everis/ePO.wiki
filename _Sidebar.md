@@ -17,7 +17,7 @@
 
 **Information Requirements**
 
-* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information Requirements - v2.0.0)
+* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information Requirements-v2.0.0)
 
 * [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements)  
 
@@ -57,13 +57,9 @@
 
 **Information Requirements**
 
-* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information Requirements - v1.00)
+* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information Requirements-v1.00)
 
 * [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements)  
-
-**Glossary**  
-
-* [eProcurement Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary)
 
 **Conceptual Model**  
 
