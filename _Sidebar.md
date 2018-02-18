@@ -1,7 +1,7 @@
 ## **Glossary**  
 
 * [EU eProcurement Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary)
-* [Glossary Issues Management]()
+* [Glossary Management]()
 
 ***
 
