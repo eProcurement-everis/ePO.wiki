@@ -10,15 +10,16 @@
 
 * [**Online documentation**](https://eprocurement-everis.github.io/) 
 (in progress...)
-* **PDF version**
 
-### **Scope**
+* **PDF version**
 
 * [**Use case 1: Data journalism and transparency**](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1-Data-journalism)
 
-* **Information Requirements**
+**Information Requirements**
 
-* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information Requirements (v2.0.0))
+* [**Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information Requirements - v1.00)
+
+* [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements)  
 
 * **Conceptual Model**
 
@@ -56,7 +57,7 @@
 
 **Information Requirements**
 
-* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information Requirements (v1.00))
+* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information Requirements - v1.00)
 
 * [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements)  
 
