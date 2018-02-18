@@ -57,7 +57,7 @@
 
 **Information Requirements**
 
-* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information Requirements-v1.00)
+* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v1.00)
 
 * [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements)  
 
