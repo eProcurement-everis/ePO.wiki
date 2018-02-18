@@ -12,9 +12,9 @@ As explained in the [specification document](https://eprocurement-everis.github.
 
 The outcome of the task "Information Requirements Elicitation" are namely two artefacts:
 
-1. The _**Information Requirements (IR v2.0.0)**_ already identified in v1.00 extended with new requirements: a natural-language (high-level) expression of information requirements identified namely throught the analysis of the Use Case 1; and
+1. The _**Information Requirements (IR v2.0.0)**_ already identified in [Information Requirements v1.00](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v1.00) and extended with new requirements: a natural-language (high-level) expression of information requirements identified namely throught the analysis of the Use Case 1; and
 
-2. The _**Data Elements Dictionary (DED v2.0.0)**_: a spread-sheet where the Use Case information requirements are broken down into more detailed information requirements, axyoms, business rules and annotations resulting from the analysis.
+2. The _**Data Elements Dictionary (DED v2.0.0)**_: a [spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx) where the Use Case information requirements are broken down into more detailed information requirements, axyoms, business rules and annotations resulting from the analysis.
 
 ## The Data Elements Dictionary (DED v2.0.0)
 
