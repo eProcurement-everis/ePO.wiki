@@ -36,6 +36,7 @@ _Example_:
 7. Submit the issue.
 
 _Example_:
+
 ![New Glossary Concept ](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/GlossaryNewConcept.png)
 
 ## How to search for issues related to the Glossary
@@ -48,10 +49,12 @@ _You can either_:
 
 ![Searching labels](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/GlossarySearchingByLabel_1.png)
 
-* Click on "glossary":
+* And click on "glossary", this will return the list of issues related to the glossary:
 
 ![List of labels](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ListOfLabels.png)
 
 2. Search for issues the title of which contain the word "GLOSSARY" followed by the text representing the concept:
+
+
 
 
