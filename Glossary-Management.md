@@ -36,6 +36,6 @@ _Example_:
  * Submit the issue.
 
 _Example_:
-
+![New Glossary Concept ](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/GlossaryNewConcept.png)
 
 
