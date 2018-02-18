@@ -6,36 +6,44 @@ Hence the contribution of the experts in the e-Procurement business domain is cr
 
 If you want to contribute to the improvement or extension of the ePO Glossary:
 
-1. If you are not yet a member of the Working Group, you must first register as such. Contact an [EPO Administrator](mailto:epo@publications.europa.eu) to register;
+If you are not yet a member of the Working Group, you must first register as such. Contact an [EPO Administrator](mailto:epo@publications.europa.eu) to register;
 
-2. Open the [Glossary spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx);
+## How to improve a concept
 
-3. If you want **to improve a concept**: 
- * Search for the concept you want to improve in the spread-sheet;
- * Copy the text of the concept, in column "B". Now you have it in the clipboard;
- * Go the Github "Issues" space (tab "Issues") and create a new Issue;
- * In the title of the new Issue introduce **GLOSSARY-**; and
- * Paste the concept you copied in the clipboard; e.g. **Abnormally low tenders**; and
- * Add a very short text related to the issue, e.g. **: definition improvement**;
- * Provide a sufficient description of what is the issue in the current definition and how you to propose to improve it. At the end of your proposal provide always the new definition that includes your proposal;
- * Assign the label "Glossary" to the Issue (see example below);
- * Submit the issue.
+1. Open the [Glossary spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx);
+2. Search for the concept you want to improve in the spread-sheet;
+3. Copy the text of the concept, in column "B". Now you have it in the clipboard;
+4. Go the Github "Issues" space (tab "Issues") and create a new Issue;
+5. In the title of the new Issue introduce **GLOSSARY-**; and
+6. Paste the concept you copied in the clipboard; e.g. **Abnormally low tenders**; and
+7. Add a very short text related to the issue, e.g. **: definition improvement**;
+8. Provide a sufficient description of what is the issue in the current definition and how you to propose to improve it. At the end of your proposal provide always the new definition that includes your proposal;
+9. Assign the label "Glossary" to the Issue (see example below);
+10. Submit the issue.
 
 _Example_: 
 
 ![Glossary Issue](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/GlossaryIssueMaintenance.png)
 
-4. If you want **to create a new entry in the Glossary** for a new concept:
+## How to create a new entry in the Glossary for a new concept
 
- * Go the Github "Issues" space (tab "Issues") and create a new Issue;
- * In the title of the new Issue introduce **GLOSSARY-**; and
- * Introduce a text representing the concept; e.g. **Economic Operator"; and
- * Add the text **: New concept**; and
- * Provide the definition of the new new concept; and
- * Assign the label "Glossary";
- * Submit the issue.
+1. Go the Github "Issues" space (tab "Issues") and create a new Issue;
+2. In the title of the new Issue introduce **GLOSSARY-**; and
+3. Introduce a text representing the concept; e.g. **Economic Operator"; and
+4. Add the text **: New concept**; and
+5. Provide the definition of the new new concept; and
+6. Assign the label "Glossary";
+7. Submit the issue.
 
 _Example_:
 ![New Glossary Concept ](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/GlossaryNewConcept.png)
+
+## How to search for issues related to the Glossary
+
+_You can either_:
+
+1. Search for issues labelled with "glossary":
+
+2. Search for issues the title of which contain the word "GLOSSARY" followed by the text representing the concept:
 
 
