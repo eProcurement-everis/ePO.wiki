@@ -17,3 +17,4 @@ The outcome of the task "Information Requirements Elicitation" are namely two ar
 2. The _**Data Elements Dictionary (DED v2.0.0)**_: a spread-sheet where the Use Case information requirements are broken down into more detailed information requirements, axyoms, business rules and annotations resulting from the analysis.
 
 ## The Data Elements Dictionary
+
