@@ -5,7 +5,9 @@
 
 ***
 
-## **Specification**
+## **ePO v2.0.0**
+
+### Specification
 
 * [**Online documentation**](https://eprocurement-everis.github.io/) 
 (in progress...)
@@ -14,7 +16,7 @@
 
 * [**Use case 1: Data journalism and transparency**](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1-Data-journalism)
 
-## **Development**
+### **Development**
 
 **Information Requirements**
 
