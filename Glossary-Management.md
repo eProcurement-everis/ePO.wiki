@@ -11,7 +11,7 @@ If you want to contribute to the improvement or extension of the ePO Glossary:
 2. Open the [Glossary spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx);
 
 3. If you want to improve a concept: 
-..1. Search for the concept you want to improve in the spread-sheet;
+··1. Search for the concept you want to improve in the spread-sheet;
 ..2. Copy the text of the concept, in column "B". Now you have it in the clipboard;
 ..3. Go the Github "Issues" space (tab "Issues") and create a new Issue;
 ..4. In the title of the new Issue introduce _**GLOSSARY-**_, and
