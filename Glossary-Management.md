@@ -53,9 +53,16 @@ _You can either_:
 
 ![List of labels](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ListOfLabels.png)
 
-2. Search for issues the title of which contain the word "GLOSSARY", optionally followed by the text representing the concept. This will filter the list of issues containing the text introduced in the search field:
+2. Or you can search for issues the title of which contain the word "GLOSSARY", optionally followed by the text representing the concept. This will filter the list of issues containing the text introduced in the search field:
 
 ![Filtered search](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/IssueSearchByFilteredNamed.png)
+
+## Discussions and decisions about the Glossary
+
+Creating issues requesting changes about the entries of the glossary or asking for the creation of new entries is intended to start collaborative discussions that MUST end in a final decision agreed by the majority of the members of the Working Group. 
+
+To discuss about definition changes or new entries requests search for the issue and add your own comment, like in this example below:
+
 
 
 
