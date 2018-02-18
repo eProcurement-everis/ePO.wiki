@@ -6,8 +6,10 @@
 
 ## [**ePO - v2.0.0**](https://github.com/eProcurement-everis/O3PO/wiki)
 
-### **Specification Document**
+### **Specification**
 
+* [**Online documentation**](https://eprocurement-everis.github.io/) (in progress...)
+* **PDF version 
 
 ### **Scope**
 
