@@ -68,7 +68,7 @@ To discuss about definition changes or new entries requests search for the issue
 
 ## Maintenance of the ePO Glossary spread-sheet
 
-The final decisions MUST be gathered in the [ePO Glossary spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx) (tab _ePO Dictionary_ of the spread-sheet).
+The final decisions MUST be gathered in the [ePO Glossary spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx) (tab _"ePO Dictionary"_ of the spread-sheet).
 
 The Technical Team (TT) in charge of the development and maintenance of the ePO, and only them, SHALL regularly peruse all the closed issues related to the ePO Glossary and WILL ensure that the entries in the ePO Glossary spread-sheet are correct and up to the date.
 
