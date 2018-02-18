@@ -51,3 +51,11 @@ One way of listing this information is using a table (in a spread-sheet, for exa
 * **O - "Axyom Ojbects**": The object of the axyom; as in "Lots are disjoint with Groups of Lots" where "Groups of Lots" are the object of the disjoint axyom, meaning that a specific procurement procedure that is divided into Lots will refer to individual Lots or to Groups of Lots but not to both;
 
 * **P - "Business Rules**: Ontology constraints and axyoms cannot control specific business rules, as when flexible cardinalities that in certain situations need to be further restricted (e.g.: "If Procurement Procedure is divided into lots then cardinality SHOULD be 1"); or to check the values of two or more fields that is present in different individuals (e.g., "If an economic group has already been registered the text of the group name SHOULD match exactly the text kept in the registry. If this name is used in different places the text of the name MUST be always, and exactly, the same in all those placeholders."
+
+*Rows*:
+
+* **Pink rows**": represents a class. The rows betwee one pink row and another are the content of the class;
+
+* **Transparent rows**": represent a property of a class the range of which is an attribute (simple data type);
+
+* **Green rows**": represents a property of class the range of which is another class of the Ontology.
