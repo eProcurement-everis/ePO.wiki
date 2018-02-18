@@ -14,11 +14,13 @@ If you want to contribute to the improvement or extension of the ePO Glossary:
  * Search for the concept you want to improve in the spread-sheet;
  * Copy the text of the concept, in column "B". Now you have it in the clipboard;
  * Go the Github "Issues" space (tab "Issues") and create a new Issue;
- * In the title of the new Issue introduce **GLOSSARY-**, and
- * Paste the concept you copied in the clipboard; e.g. **Abnormally low tenders**
- * Add a very short text related to the issue, e.g. _**: definition improvement**_;
- * An example of a complete title would be: **GLOSSARY-Abnormally low tenders: definition needs improvement**
- * Provide a sufficient description of what is the issue in the current definition and how you to propose to improve it. At the end of your proposal provide always the new definition that includes your proposal.
- * 9. Save the issue.
+ * In the title of the new Issue introduce **GLOSSARY-**; and
+ * Paste the concept you copied in the clipboard; e.g. **Abnormally low tenders**; and
+ * Add a very short text related to the issue, e.g. **: definition improvement**;
+ * Provide a sufficient description of what is the issue in the current definition and how you to propose to improve it. At the end of your proposal provide always the new definition that includes your proposal;
+ * Assign the label "Glossary" to the Issue (see example below);
+ * Save the issue.
+
+
 
 
