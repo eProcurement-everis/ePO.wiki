@@ -19,7 +19,9 @@ If you want to contribute to the improvement or extension of the ePO Glossary:
  * Add a very short text related to the issue, e.g. **: definition improvement**;
  * Provide a sufficient description of what is the issue in the current definition and how you to propose to improve it. At the end of your proposal provide always the new definition that includes your proposal;
  * Assign the label "Glossary" to the Issue (see example below);
- * Save the issue.
+ * Submit the issue.
+
+![Glossary Issue](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/GlossaryIssueMaintenance.png)
 
 
 
