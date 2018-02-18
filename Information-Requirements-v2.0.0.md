@@ -22,7 +22,7 @@ Information Analysts need to, based on each information requirement, make decisi
 
 Classes in turn are linked amongst themselves and those links are to be represented with "_**properties**_" that need to be identified with a name (a term), and defined properly based on constraints (e.g. "_**cardinality**_"), "_**axioms*_ (e.g. "class A is equivalent to class B"), or "_**business rules**_ (e.g. "If the Procurement Procedure is divided into Lots then this element is mandatory)".
 
-One way of listing this information is using a table (in a spread-sheet, for example) with the following columns and rows:
+One way of listing this information is using a _**Data Elements Dictionary**_, a table with the following columns and rows:
 
 ![ePO DED](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ePO_DED.png)
 
@@ -52,7 +52,7 @@ One way of listing this information is using a table (in a spread-sheet, for exa
 
 * **P - "Business Rules**: Ontology constraints and axyoms cannot control specific business rules, as when flexible cardinalities that in certain situations need to be further restricted (e.g.: "If Procurement Procedure is divided into lots then cardinality SHOULD be 1"); or to check the values of two or more fields that is present in different individuals (e.g., "If an economic group has already been registered the text of the group name SHOULD match exactly the text kept in the registry. If this name is used in different places the text of the name MUST be always, and exactly, the same in all those placeholders."
 
-*Rows*:
+**Rows**:
 
 * **Pink rows**": represents a class. The rows betwee one pink row and another are the content of the class;
 
