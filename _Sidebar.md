@@ -1,6 +1,7 @@
 ## **Glossary**  
 
 * [EU eProcurement Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary)
+* [Glossary Issues Management]()
 
 ***
 
@@ -15,6 +16,8 @@
 
 * [**Use case 1: Data journalism and transparency**](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1-Data-journalism)
 
+## **Development**
+
 **Information Requirements**
 
 * [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v2.0.0)
@@ -23,11 +26,9 @@
 
 * **Conceptual Model**
 
-* **Mapping of the conceptual data entities to OWL** 
+* **OWL** 
 
-## **Development**
-
-* [Decisions](https://github.com/eProcurement-everis/ePO/wiki/Decisions)
+** [Technical decisions](https://github.com/eProcurement-everis/ePO/wiki/Decisions)
 
 ### **Project management**
 
