@@ -32,11 +32,9 @@ One way of listing this information is using a table (in a spread-sheet, for exa
 
 * **B - "ePO Business Term"**: Contains a label in English ("the term") assigned by the analysts to each class or property of the Dictionary. Beware that:
 
-*** A _**term is a set of one or more words that represent a concept**_. 
-
-***All the concepts of the ePO Ontology are defined in the [ePO Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary)**. 
-
-*** Hence each term in the DED is, in principle, taken from the Glossary. However the analysts sometimes decide to shorten the text (the label) of the term by combining differently the words of the term or by eliminating some words (e.g. "Access Tool URI" instead of "URI of the Access Tool"). The reason for this is that at desing and implementation time the name of the classes and properties need to be simple and yet self-explanatory. When this happens, the rewording MUST be agreed with the Working Group.
+ * _**A term is a set of one or more words that represent a concept**_;
+ * _**All the concepts of the ePO Ontology are defined in the [ePO Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary)**__; 
+* The analysts sometimes decide to shorten the text (the label) of the term by combining differently the words of the term or by eliminating some words (e.g. "Access Tool URI" instead of "URI of the Access Tool"). The reason for this is that at desing and implementation time the name of the classes and properties need to be simple and yet self-explanatory. When this happens, the rewording MUST be agreed with the Working Group.
 
 * **C - "Concept Definition"**: The definition of each concept as it appears in the ePO Glossary.
 
