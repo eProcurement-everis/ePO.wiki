@@ -61,8 +61,16 @@ _You can either_:
 
 Creating issues requesting changes about the entries of the glossary or asking for the creation of new entries is intended to start collaborative discussions that MUST end in a final decision agreed by the majority of the members of the Working Group. 
 
-To discuss about definition changes or new entries requests search for the issue and add your own comment, like in this example below:
+To discuss about definition changes or new entries requests search for the issue and add your own comment. At some point, the Working Group will agree on the issue and will close it: 
 
+
+![Glssary discussion thread](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/GlossaryDiscussionThread.png)
+
+## Maintenance of the ePO Glossary spread-sheet
+
+The final decisions MUST be gathered in the [ePO Glossary spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx) (tab _ePO Dictionary_ of the spread-sheet).
+
+The Technical Team (TT) in charge of the development and maintenance of the ePO, and only them, SHALL regularly peruse all the closed issues related to the ePO Glossary and WILL ensure that the entries in the ePO Glossary spread-sheet are correct and up to the date.
 
 
 
