@@ -10,17 +10,17 @@
 
 * [**Online documentation**](https://eprocurement-everis.github.io/) 
 (in progress...)
-* **PDF version 
+* **PDF version**
 
 ### **Scope**
 
 * [**Use case 1: Data journalism and transparency**](https://github.com/eProcurement-everis/O3PO/wiki/Use-case-1-Data-journalism)
 
-* **Information Requirements** (available soon)
+* **Information Requirements**
 
-* **Conceptual Model** (available soon)
+* **Conceptual Model**
 
-* **Mapping of the conceptual data entities to OWL** (available soon)
+* **Mapping of the conceptual data entities to OWL** 
 
 ## **Development**
 
