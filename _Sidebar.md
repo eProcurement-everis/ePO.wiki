@@ -28,6 +28,8 @@
 
 ### **Project management**
 
+* Milestones
+
 * Governance and Roles 
 
 * [Methodology](https://github.com/eProcurement-everis/O3PO/wiki/Methodology)
