@@ -26,7 +26,9 @@
 
 **OWL** 
 
-**[Technical decisions**](https://github.com/eProcurement-everis/ePO/wiki/Decisions)
+**Technical decisions**
+
+* [Design](https://github.com/eProcurement-everis/ePO/wiki/Decisions)
 
 ### **Project management**
 
