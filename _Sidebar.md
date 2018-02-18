@@ -5,9 +5,7 @@
 
 ***
 
-## [**ePO - v2.0.0**](https://github.com/eProcurement-everis/ePO/wiki)
-
-### **Specification**
+## **Specification**
 
 * [**Online documentation**](https://eprocurement-everis.github.io/) 
 (in progress...)
@@ -24,11 +22,11 @@
 
 * [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements)  
 
-* **Conceptual Model**
+**Conceptual Model**
 
-* **OWL** 
+**OWL** 
 
-** [Technical decisions](https://github.com/eProcurement-everis/ePO/wiki/Decisions)
+**[Technical decisions**](https://github.com/eProcurement-everis/ePO/wiki/Decisions)
 
 ### **Project management**
 
