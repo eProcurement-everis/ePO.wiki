@@ -2,8 +2,8 @@
 
 This version 2.0.0 of the ePO takes the following inputs for the elicitation of information requirements, axioms and business rules:
 
-1. The Use Case 1 defined in version 1.00, "Journalism"; and
-2. The Standards, business needs and Legislation studied in the previous versions, plus the most recent developments;
+1. The _Use Case 1 defined in version 1.00_, "Journalism"; and
+2. The _Standards, business needs and Legislation_ studied in the previous versions, plus the most recent developments;
 
 ![Information Requirements and DED](https://eprocurement-everis.github.io/images/v2.0.0-Scope.png)
 
