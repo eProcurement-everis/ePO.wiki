@@ -28,7 +28,7 @@
 
 * [CM - Visualisation](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model)
 
-* [CM - Classes]()
+* [CM - Classes](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model#classes)
 
 **OWL** 
 
