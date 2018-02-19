@@ -22,7 +22,7 @@
 
 * [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v2.0.0)
 
-* [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements)  
+* [Information requirement and DED management](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements)  
 
 **Conceptual Model**
 
