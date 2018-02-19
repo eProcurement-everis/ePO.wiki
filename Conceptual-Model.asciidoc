@@ -12,7 +12,8 @@ This other view adds the attributes of each class, including cardinalitites and 
 .ePO Conceptual Data Model, overview
 image::https://eprocurement-everis.github.io/images/ConceptualModel_Overview_Detailed.png[ePO Conceptual Data Model, overview, align="center"]
 
-The subsections below provides further details on key Classes of the ePO and about how these Classes relate to other Ontologies.
+
+The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies.
 
 == Classes
 
