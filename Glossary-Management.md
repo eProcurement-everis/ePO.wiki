@@ -6,7 +6,7 @@ Hence the contribution of the experts in the e-Procurement business domain is cr
 
 If you want to contribute to the improvement or extension of the ePO Glossary:
 
-If you are not yet a member of the Working Group, you must first register as such. Contact an [EPO Administrator](mailto:epo@publications.europa.eu) to register;
+If you are not yet a member of the Working Group, you must first register as such. Contact an [EPO Administrator](mailto:op-eprocurement-ontology@publications.europa.eu) to register;
 
 ## How to improve a concept
 
