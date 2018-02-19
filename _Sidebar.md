@@ -28,6 +28,8 @@
 
 * [CM - Visualisation](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model)
 
+* [CM - Classes]()
+
 **OWL** 
 
 **Technical decisions**
