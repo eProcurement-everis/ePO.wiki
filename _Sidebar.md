@@ -38,7 +38,7 @@
 
 ### **Project management**
 
-* Milestones
+* [Milestones](https://github.com/eProcurement-everis/ePO/wiki/Milestones)
 
 * Governance and Roles 
 
