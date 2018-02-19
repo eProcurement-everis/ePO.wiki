@@ -12,15 +12,24 @@ This other view adds the attributes of each class, including cardinalitites and 
 .ePO Conceptual Data Model, overview
 image::https://eprocurement-everis.github.io/images/ConceptualModel_Overview_Detailed.png[ePO Conceptual Data Model, overview, align="center"]
 
-
 The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies.
 
 == Classes
 
 === Procuring Entity
 
+.ePO Conceptual Data Model, overview
+image::https://eprocurement-everis.github.io/images/CM_ProcuringEntity.png[Procuring Entity, overview, align="center"]
+
 === Economic Operator
+.ePO Conceptual Data Model, overview
+image::https://eprocurement-everis.github.io/images/CM_EconomicOperator.png[Economic Operator, overview, align="center"]
 
-=== Lots
+=== Lot
+.ePO Conceptual Data Model, overview
+image::https://eprocurement-everis.github.io/images/CM_Lots.png[Lot, align="center"]
 
+=== Criterion
+.ePO Conceptual Data Model, overview
+image::https://eprocurement-everis.github.io/images/CM_Criterion.png[Criterion, align="center"]
 
