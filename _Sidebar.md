@@ -14,7 +14,7 @@
 
 * **PDF version**
 
-* [**Use case 1: Transparency and Monitoring**](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1:-Transparency-and-Monitoring)
+* [**Use case 1: Transparency and Monitoring**](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1-Data-journalism)
 
 ### **Development**
 
