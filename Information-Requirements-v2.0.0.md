@@ -54,7 +54,7 @@ One way of listing this information is using a _**Data Element Dictionary**_, a 
 
 **Rows**:
 
-* "**Pink rows**": represents a class. The rows betwee one pink row and another are the content of the class;
+* "**Pink rows**": represents a class. The rows between one pink row and another are the content of the class;
 
 * "**Transparent rows**": represent a property of a class the range of which is an attribute (simple data type);
 
