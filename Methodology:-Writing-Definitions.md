@@ -23,7 +23,7 @@
   *A definition should define only one thing.
 * When referring to other classes, use the glossary to produce consistently written definitions across the ontology.
 * Include exactly one genus:
-  * The genus is a superordinate term (a broader term, but not too broad) that tells us what kind of thing we are dealing with. Example: Body that managed the the budget allocated for the procedure and pays for the items being procured ( “body” is the superordinate term of buyer”).
+  * The genus is a superordinate term (a broader term, but not too broad) that tells us what kind of thing we are dealing with. Example: Body that manages the budget allocated for the procedure and pays for the items being procured ( “body” is the superordinate term of buyer”).
 * Use the genus proximus: 
   * That is, the closest parent term. This ensures that the genus is specific enough and that all the terms at the same level have the same genus. For example “Free Acces: Non-payment required for unrestricted and full availability of tendering documents.”; where non-payment and unrestricted are close to (proximus) to “free” and “access”.
 * Avoid plurals;
