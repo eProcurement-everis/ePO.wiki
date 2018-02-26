@@ -14,7 +14,7 @@ The outcome of the task "Information Requirements Elicitation" are namely two ar
 
 1. The _**Information Requirements (IR v2.0.0)**_ already identified in [Information Requirements v1.00](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v1.00) and extended with new requirements: a natural-language (high-level) expression of information requirements identified namely throught the analysis of the Use Case 1; and
 
-2. The _**Data Element Dictionary (DED v2.0.0)**_: a [spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx) where the Use Case information requirements are broken down into more detailed information requirements, axyoms, business rules and annotations resulting from the analysis.
+2. The _**Data Element Dictionary (DED v2.0.0)**_: a [spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx) where the Use Case information requirements are broken down into more detailed information requirements, axioms, business rules and annotations resulting from the analysis.
 
 ## The Data Element Dictionary (DED v2.0.0)
 
@@ -44,11 +44,11 @@ One way of listing this information is using a _**Data Element Dictionary**_, a 
 
 * **J to M - in e-Forms, v1.00, OCDS, etc.**": used by the analysts to check whether this elements was defined in one of the studied ontologies, standards or resources *related to the business domain* selected to be reused. Beware that other *generic* ontologies and vocabularies are also [used or reused](https://joinup.ec.europa.eu/collection/sharing-and-reuse-it-solutions) by ePO, e.g. W3C org (Organization), W3C rov (Registered Organizations), ISA2's Core Criterion and Evidence Vocabulary, Dublin Core, vCard, FOAF, etc.
 
-* **N - "Axyoms**": Analysts while studying the data element MAY already identify certain elementary conditions to which the properties MAY be submitted, e.g. transitivity, disjointness, reciprocity, etc.;
+* **N - "Axioms**": Analysts while studying the data element MAY already identify certain elementary conditions to which the properties MAY be submitted, e.g. transitivity, disjointness, reciprocity, etc.;
 
-* **O - "Axyom Ojbects**": The object of the axyom; as in "Lots are disjoint with Groups of Lots" where "Groups of Lots" are the object of the disjoint axyom, meaning that a specific procurement procedure that is divided into Lots will refer to individual Lots or to Groups of Lots but not to both;
+* **O - "Axiom Ojbects**": The object of the axiom; as in "Lots are disjoint with Groups of Lots" where "Groups of Lots" are the object of the disjoint axiom, meaning that a specific procurement procedure that is divided into Lots will refer to individual Lots or to Groups of Lots but not to both;
 
-* **P - "Business Rules**": Ontology constraints and axyoms cannot control specific business rules, as when flexible cardinalities that in certain situations need to be further restricted (e.g.: "If Procurement Procedure is divided into lots then cardinality SHOULD be 1"); or to check the values of two or more fields that is present in different individuals (e.g., "If an economic group has already been registered the text of the group name SHOULD match exactly the text kept in the registry. If this name is used in different places the text of the name MUST be always, and exactly, the same in all those placeholders."
+* **P - "Business Rules**": Ontology constraints and axioms cannot control specific business rules, as when flexible cardinalities that in certain situations need to be further restricted (e.g.: "If Procurement Procedure is divided into lots then cardinality SHOULD be 1"); or to check the values of two or more fields that is present in different individuals (e.g., "If an economic group has already been registered the text of the group name SHOULD match exactly the text kept in the registry. If this name is used in different places the text of the name MUST be always, and exactly, the same in all those placeholders."
 
 **Rows**:
 
