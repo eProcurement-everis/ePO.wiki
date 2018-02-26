@@ -18,7 +18,7 @@ The outcome of the task "Information Requirements Elicitation" are namely two ar
 
 ## The Data Element Dictionary (DED v2.0.0)
 
-Information Analysts need to, based on each information requirement, make decisions like determining whether an element is an entity representing a "_**class**_" of objects, an "_**attribute**_" of the class of a basic data type e.g. a code, an identifier, a date, a time, a text, etc.), or a more complex object associated to the class (e.g. another class).
+Information Analysts need to, based on each information requirement, make decisions like determining whether an element is an entity representing a _class_ of objects, an _attribute_" of the class of a basic data type e.g. a code, an identifier, a date, a time, a text, etc.), or a more complex _data object_ associated to the class (e.g. another class).
 
 One way of listing this information is using a _**Data Element Dictionary**_, a table (e.g. a [spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx)) with the following columns and rows:
 
