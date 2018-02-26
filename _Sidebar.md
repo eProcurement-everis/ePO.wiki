@@ -33,7 +33,7 @@
 
 **OWL** 
 
-* OWL-TTL
+* [OWL-TTL](https://github.com/eProcurement-everis/ePO/blob/master/05_Implementation/ttl/ePOv2.0.0.ttl)
 
 * SPARQL End-point
 
