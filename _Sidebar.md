@@ -33,6 +33,10 @@
 
 **OWL** 
 
+* OWL-TTL
+
+* SPARQL End-point
+
 **Technical decisions**
 
 * [Design](https://github.com/eProcurement-everis/ePO/wiki/Decisions)
