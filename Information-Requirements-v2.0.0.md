@@ -18,9 +18,7 @@ The outcome of the task "Information Requirements Elicitation" are namely two ar
 
 ## The Data Element Dictionary (DED v2.0.0)
 
-Information Analysts need to, based on each information requirement, make decisions like determining whether an element is an entity representing a "_**class**_" of objects or a basic "_**attribute**_" of the class, and per each attribute identify the type value that should be expected for that attribute (e.g. a code, an identifier, a date, a time, a text, etc.).
-
-Classes in turn are linked amongst themselves and those links are to be represented with "_**properties**_" that need to be identified with a name (a term), and defined properly based on constraints (e.g. "_**cardinality**_"), "_**axioms**_ (e.g. "class A is equivalent to class B"), or "_**business rules**_ (e.g. "If the Procurement Procedure is divided into Lots then this element is mandatory)".
+Information Analysts need to, based on each information requirement, make decisions like determining whether an element is an entity representing a "_**class**_" of objects, an "_**attribute**_" of the class of a basic data type e.g. a code, an identifier, a date, a time, a text, etc.), or a more complex object associated to the class (e.g. another class).
 
 One way of listing this information is using a _**Data Element Dictionary**_, a table (e.g. a [spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx)) with the following columns and rows:
 
@@ -30,7 +28,7 @@ One way of listing this information is using a _**Data Element Dictionary**_, a 
 
 * **A - "IR#ID"**: Reserved to link each entry of the Dictionary (each element) with the general or concrete information requirement that generated the class, attribute or property;
 
-* **B - "ePO Business Term"**: Contains a label in English ("the term") assigned by the analysts to each class or property of the Dictionary. Beware that: (i) _**A term is a set of one or more words that represent a concept**_; (ii) all the concepts of the ePO Ontology are defined in the [ePO Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary); and (iii) the analysts sometimes decide to shorten the text (the label) of the term by combining differently the words of the term or by eliminating some words (e.g. "Access Tool URI" instead of "URI of the Access Tool"). The reason for this is that at desing and implementation time the name of the classes and properties need to be simple and yet self-explanatory. When this happens, the rewording MUST be agreed with the Working Group.
+* **B - "ePO Business Term"**: Contains a label in English ("the term") assigned by the analysts to each class or property of the Dictionary. Beware that: (i) _**A term is a set of one or more words that represent a concept**_; (ii) most of the concepts of the ePO Ontology are defined in the [ePO Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary); and (iii) the analysts sometimes decide to shorten the text (the label) of the term by combining differently the words of the term or by eliminating some words (e.g. "Access Tool URI" instead of "URI of the Access Tool"). The reason for this is that at desing and implementation time the name of the classes and properties need to be simple and yet self-explanatory. When this happens, the rewording SHALL be agreed with the Working Group.
 
 * **C - "Concept Definition"**: The definition of each concept as it appears in the ePO Glossary.
 
