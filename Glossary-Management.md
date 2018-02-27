@@ -13,7 +13,7 @@ If you are not yet a member of the Working Group, you must first register as suc
 1. Open the [Glossary](https://eprocurement-everis.github.io/Glossary.html) in a new window;
 2. Search for the concept you want to improve in the Glossary; e.g. "Abnormally low tenders"
 3. Copy the text of the entry ("Abnormally low tenders"). Now you have it in the clipboard;
-4. Go the GitHub [Issues](https://github.com/eprocurementontology/eprocurementontology/issues) and create a new Issue;
+4. Go the GitHub [Issues](https://github.com/eProcurement-everis/ePO/issues) and create a new Issue;
 5. In the title of the new Issue introduce **GLOSSARY-**; and
 6. Paste the concept you copied in the clipboard; e.g. "Abnormally low tenders"; and
 7. Optionally, add a very short text related to the issue, e.g. **: definition improvement**;
@@ -26,9 +26,9 @@ _Example_:
 
 ![Glossary Issue](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/GlossaryIssueMaintenance.png)
 
-## How to require a new concept
+## How to add a new glossary entry
 
-1. Go the GitHub "Issues" space (tab "Issues") and create a new Issue;
+1. Option-1: In the Wiki menu on the right side click on the link [Add a new glossary entry](https://github.com/eProcurement-everis/ePO/labels/glossary). Option-2: Go the GitHub [Issues](https://github.com/eProcurement-everis/ePO/issues) space and create a new Issue;
 2. In the title of the new Issue introduce **GLOSSARY-**; 
 3. Introduce a text representing the concept; e.g. **Economic Operator**; 
 4. Add the text **: New concept**; 
@@ -72,7 +72,4 @@ To discuss about definition changes or new entries requests search for the issue
 The final decisions will be gathered in the [ePO Glossary spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx) (tab _"ePO Dictionary"_ of the spread-sheet).
 
 The ePO team in charge of the development and maintenance of the Ontology, and only them, will regularly peruse all the closed issues and will ensure that the entries in the ePO Glossary spread-sheet are correct and up to the date.
-
-
-
 

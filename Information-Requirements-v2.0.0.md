@@ -4,17 +4,17 @@ This version 2.0.0 of the ePO takes the following inputs for the elicitation of 
 
 1. The _**Use Case 1 defined in version 1.00**_, [Data Journalism](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Data-journalism); and
 2. The _**Standards, business needs and Legislation**_ studied in the previous versions, plus the most recent developments;
-3. The _**EU eProcurement Glossary**_, maintained by the ePO Working group; see [Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary) and [Glossary Management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management).
+3. The _**EU eProcurement Glossary**_, maintained by the ePO Working group; see [Glossary](https://eprocurement-everis.github.io/Glossary.html) and [Glossary Management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management).
 
 ![Information Requirements and DED](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/InformationRequirementsAndDED.png)
 
-As explained in the [specification document](https://eprocurement-everis.github.io/#epo-v-20-0-objectives-and-scope), the developments in v2.0.0 focuses on two modules of the e-Tendering: e-Notification and e-Access.
+As it will be explained in the specification document(currently in progress), the developments in v2.0.0 focuses on two modules of the e-Tendering: e-Notification and e-Access.
 
 The outcome of the task "Information Requirements Elicitation" are namely two artefacts:
 
-1. The _**Information Requirements (IR v2.0.0)**_ already identified in [Information Requirements v1.00](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v1.00) and extended with new requirements: a natural-language (high-level) expression of information requirements identified namely throught the analysis of the Use Case 1; and
+1. The _**Information Requirements (IR v2.0.0)**_ already identified in [Information Requirements v1.00](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v1.00) and extended with new requirements: a natural-language (high-level) expression of information requirements identified namely through the analysis of the Use Case 1; and
 
-2. The _**Data Element Dictionary (DED v2.0.0)**_: a [spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx) where the Use Case information requirements are broken down into more detailed information requirements, axioms, business rules and annotations resulting from the analysis.
+2. The _**Data Element Dictionary (DED v2.0.0)**_: a [spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/ePO_GlossaryAndDED.ods) where the Use Case information requirements are broken down into more detailed information requirements, axioms, business rules and annotations resulting from the analysis.
 
 ## The Data Element Dictionary (DED v2.0.0)
 
@@ -28,7 +28,7 @@ One way of listing this information is using a _**Data Element Dictionary**_, a 
 
 * **A - "IR#ID"**: Reserved to link each entry of the Dictionary (each element) with the general or concrete information requirement that generated the class, attribute or property;
 
-* **B - "ePO Business Term"**: Contains a label in English ("the term") assigned by the analysts to each class or property of the Dictionary. Beware that: (i) _**A term is a set of one or more words that represent a concept**_; (ii) most of the concepts of the ePO Ontology are defined in the [ePO Glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary); and (iii) the analysts sometimes decide to shorten the text (the label) of the term by combining differently the words of the term or by eliminating some words (e.g. "Access Tool URI" instead of "URI of the Access Tool"). The reason for this is that at desing and implementation time the name of the classes and properties need to be simple and yet self-explanatory. When this happens, the rewording shall be agreed with the Working Group.
+* **B - "ePO Business Term"**: Contains a label in English ("the term") assigned by the analysts to each class or property of the Dictionary. Beware that: (i) _**A term is a set of one or more words that represent a concept**_; (ii) most of the concepts of the ePO Ontology are defined in the [ePO Glossary](https://eprocurement-everis.github.io/Glossary.html); and (iii) the analysts sometimes decide to shorten the text (the label) of the term by combining differently the words of the term or by eliminating some words (e.g. "Access Tool URI" instead of "URI of the Access Tool"). The reason for this is that at design and implementation time the name of the classes and properties need to be simple and yet self-explanatory. When this happens, the rewording shall be agreed with the Working Group.
 
 * **C - "Concept Definition"**: The definition of each concept as it appears in the ePO Glossary.
 
@@ -42,7 +42,7 @@ One way of listing this information is using a _**Data Element Dictionary**_, a 
 
 * **H - "Cardinality**": Identifies the multiplicity and compulsorility of an element inside a class. The possibilities are: 1, meaning "compulsory"; 1..n, meaning at least one instance is compulsory, but additional instances are also possible; 0..1, meaning optional and if used maximum one instance; 0..n, meaning optional and if used multiple instances are possible.
 
-* **J to M - in e-Forms, v1.00, OCDS, etc.**": used by the analysts to check whether this elements was defined in one of the studied ontologies, standards or resources *related to the business domain* selected to be reused. Beware that other *generic* ontologies and vocabularies are also [used or reused](https://joinup.ec.europa.eu/collection/sharing-and-reuse-it-solutions) by ePO, e.g. W3C org (Organization), W3C rov (Registered Organizations), ISA2's Core Criterion and Evidence Vocabulary, Dublin Core, vCard, FOAF, etc.
+* **J to M - in e-Forms, v1.00, OCDS, etc.**": used by the analysts to check whether this elements was defined in one of the studied ontologies, standards or resources *related to the business domain* selected to be reused. Beware that other *generic* ontologies and vocabularies are also used or reused by ePO, e.g. W3C org (Organization), W3C rov (Registered Organizations), ISA2's Core Criterion and Evidence Vocabulary, Dublin Core, vCard, FOAF, etc.
 
 * **N - "Axioms**": Analysts while studying the data element MAY already identify certain elementary conditions to which the properties MAY be submitted, e.g. transitivity, disjointness, reciprocity, etc.;
 

@@ -1,8 +1,9 @@
 ## **Glossary**  
 
-* [EU eProcurement Glossary](https://eprocurement-everis.github.io/Glossary.html)
-* [Glossary Management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management)
-* Writing Definitions
+* [EU eProcurement glossary](https://eprocurement-everis.github.io/Glossary.html)
+* [Glossary management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management)
+* [Add a new glossary entry](https://github.com/eProcurement-everis/ePO/labels/glossary)
+* Writing definitions
 
 ***
 
@@ -10,30 +11,29 @@
 
 ### Specification
 
-* [**Online documentation**](https://eprocurement-everis.github.io/) 
-(in progress...)
+* **Online documentation** (in progress...)
 
 * **PDF version**
 
-* [**Use case 1: Transparency and Monitoring**](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Transparency-and-Monitoring)
+* [**Use case 1: Transparency and monitoring**](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Transparency-and-Monitoring)
 
 ### **Development**
 
-**Information Requirements**
+**Information requirements**
 
-* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v2.0.0)
+* [Information requirements](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v2.0.0)
 
-* [Information requirement and DED management](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements)  
+* [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements) 
 
-**Conceptual Model**
+**Conceptual model**
 
 * [CM - Visualisation](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model)
 
-* [CM - Classes](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model#classes)
+* [CM - Classes](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model#classes) 
 
 **OWL** 
 
-* [OWL-TTL](https://github.com/eProcurement-everis/ePO/blob/master/05_Implementation/ttl/ePOv2.0.0.ttl)
+* [OWL-TTL](https://github.com/eProcurement-everis/ePO/05_Implementation/ttl/ePOv2.0.0.ttl)
 
 * SPARQL End-point
 
@@ -45,14 +45,13 @@
 
 * [Milestones](https://github.com/eProcurement-everis/ePO/wiki/Milestones)
 
-* Governance and Roles 
+* Governance and roles 
 
 * [Methodology](https://github.com/eProcurement-everis/ePO/wiki/Methodology)
 
 * [Tools](https://github.com/eProcurement-everis/ePO/wiki/Tools)
 
 * [Results](https://github.com/eProcurement-everis/ePO/wiki/Results)
-
 ***
 
 ## [**ePO - v1.00**](https://github.com/eProcurement-everis/ePO/wiki/Welcome-to-the-ePO-v1.00-Wiki!)
@@ -67,13 +66,13 @@
 
 * [Add a new use case](https://github.com/eProcurement-everis/ePO/wiki/Add-a-new-use-case)
 
-**Information Requirements**
+**Information requirements**
 
-* [Information Requirements](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v1.00)
+* [Information requirements](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v1.00)
 
 * [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements)  
 
-**Conceptual Model**  
+**Conceptual model**  
 
 * [CM - Visualisation](https://github.com/eProcurement-everis/ePO/wiki/CM---Visualisation)
 
