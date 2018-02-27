@@ -43,7 +43,7 @@
 
 ### **Project management**
 
-* [Milestones](https://github.com/eProcurement-everis/ePO/wiki/OP-Version-2.0.0-Milestones)
+* [Milestones](https://github.com/eProcurement-everis/ePO/wiki/Milestones)
 
 * Governance and Roles 
 
@@ -59,11 +59,11 @@
 
 **Use Cases**
 
-* [Use case 1: Data journalism](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1-Data-journalism)
+* [Use case 1: Data journalism](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Data-journalism)
 
-* [Use Case 2: Automated matchmaking of procured services and products with businesses](https://github.com/eProcurement-everis/ePO/wiki/Use-Case-2-Automated-matchmaking-of-procured-services-and-products-with-businesses)
+* [Use case 2: Automated matchmaking of procured services and products with businesses](https://github.com/eProcurement-everis/ePO/wiki/Use-case-2.-Automated-matchmaking-of-procured-services-and-products-with-businesses)
 
-* [Use case 3: Verifying VAT payments on intracommunity service provision](https://github.com/eProcurement-everis/ePO/wiki/Use-case-3-Verifying-VAT-payments-on-intracommunity-service-provision)
+* [Use case 3: Verifying VAT payments on intracommunity service provision](https://github.com/eProcurement-everis/ePO/wiki/Use-case-3.-Verifying-VAT-payments-on-intracommunity-service-provision)
 
 * [Add a new use case](https://github.com/eProcurement-everis/ePO/wiki/Add-a-new-use-case)
 
