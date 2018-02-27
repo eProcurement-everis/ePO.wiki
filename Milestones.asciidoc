@@ -1,3 +1,7 @@
 The figure below shows the main milestones of ePO development and the current status:
 
 image::https://github.com/eProcurement-everis/ePO/blob/master/05_Implementation/art/Timeline.png[ePO Timeline, overview, align="center"]
+
+*Intermediate deadlines*:
+
+* 9th of March: First revision of the Glossary by the Working Group. New concepts and modifications will be based on this first revision. OP will produce an updated spread-sheet and new concepts and improvements will be consolidated after dicussion in the Wiki issues.
