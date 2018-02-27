@@ -57,6 +57,8 @@
 
 * Resources
 
+* GitHub log book
+
 ***
 
 ## [**ePO - v1.00**](https://github.com/eProcurement-everis/ePO/wiki/Welcome-to-the-ePO-v1.00-Wiki!)
