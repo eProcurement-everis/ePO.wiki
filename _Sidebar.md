@@ -57,7 +57,7 @@
 
 * Resources
 
-* GitHub log book
+* [GitHub log book](https://github.com/eProcurement-everis/ePO/wiki/GitHub-log-book)
 
 ***
 
