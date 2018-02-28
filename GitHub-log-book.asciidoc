@@ -2,10 +2,10 @@ This page registers the changes that the everis team introduces gradually in the
 
 [cols="3"]
 |===
-|*DATE (YYYY/MM/DD)*|
-|*SECTION*|
-|*LIST OF CHANGES*|
-|*STATUS*|
+|*DATE (YYYY/MM/DD)*
+|*SECTION*
+|*LIST OF CHANGES*
+|*STATUS*
 |===
 
 |2018/02/27
