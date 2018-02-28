@@ -7,4 +7,5 @@
 | 20180214 |Given that as per today the definition of Micro, Small, Medium or Large enterprise is under consultation we have decided to model it as a code list. |
 | 20180214 |A design pattern has been created: when there are groups, the properties of these disjoint and the group adds the individuals. |
 | 20180214 |We prefer to reuse generic vocabularies rather than business vocabularies. For example: when deciding between org:Organisation, rov:RegisteredOrganisation and ubl:Party, we keep the first two and we extend based on them. |
+| 20180228 |The call for competition shall be made by a Prior Information Notice (PIN), a subsequently by a Contract Notice (CN) or an Invitation to Tender. Directive 2014/24/EU. Article 26 (5). |
 
