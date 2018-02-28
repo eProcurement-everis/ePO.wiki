@@ -15,8 +15,9 @@
 
 * **PDF version**
 
-* [**Use case 1: Transparency and monitoring**](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Transparency-and-Monitoring)
+* [Use case 1: Transparency and monitoring](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Transparency-and-Monitoring)
 
+* [Bibliographic references](https://github.com/eProcurement-everis/ePO/wiki/Bibliographic-references)
 ### **Development**
 
 **Information requirements**
@@ -55,9 +56,7 @@
 
 * [Results](https://github.com/eProcurement-everis/ePO/wiki/Results)
 
-* Resources
-
-* [Bibliographic references]()
+* Technical resources
 
 * [GitHub log book](https://github.com/eProcurement-everis/ePO/wiki/GitHub-log-book)
 
