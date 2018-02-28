@@ -6,6 +6,7 @@ This page registers the changes that the everis team introduces gradually in the
 |*SECTION*
 |*LIST OF CHANGES*
 |*STATUS*
+|===
 
 |2018/02/27
 |Wiki
