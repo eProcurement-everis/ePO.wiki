@@ -6,8 +6,17 @@ This page registers the changes that the everis team introduces gradually in the
 |*SECTION*
 |*LIST OF CHANGES*
 |*STATUS*
-|2018/02/27|wIKI|New section on the wiki, under "Project management" named link:https://github.com/eProcurement-everis/ePO/wiki/GitHub-log-book[GitHub log book]. This page contains the changes made in the GitHub.|N/A/|Ready for submission|
-|2018/02/27|wIKI|link:https://github.com/eProcurement-everis/ePO/wiki/Milestones[Milestones] wiki page has been updated to add the intermediate deadlines.|N/A/|Ready for submission
-|
+|2018/02/27
+|Wiki
+|New section on the wiki, under "Project management" named link:https://github.com/eProcurement-everis/ePO/wiki/GitHub-log-book[GitHub log book]. This page contains the changes made in the GitHub.
+|N/A/
+|Ready for submission
+
+|2018/02/27
+|Wiki
+|link:https://github.com/eProcurement-everis/ePO/wiki/Milestones[Milestones] wiki page has been updated to add the intermediate deadlines.
+|N/A/
+|Ready for submission
+
 {set:cellbgcolor!}
 |===
