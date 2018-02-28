@@ -42,7 +42,7 @@
 
 **Technical decisions**
 
-* [Design](https://github.com/eProcurement-everis/ePO/wiki/Decisions)
+* [Design proposals](https://github.com/eProcurement-everis/ePO/wiki/Design-Proposals)
 
 ### **Project management**
 
