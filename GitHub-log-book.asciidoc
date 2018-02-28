@@ -1,12 +1,11 @@
 This page registers the changes that the everis team introduces gradually in the everis' private Github. The objective is to track the changes that are to be notified to the OP for them to identify the novelties, review them and ultimately approve them before migrating the changes (or not) into the public WG Github.
 
-[cols="3"]
+[cols="4"]
 |===
 |*DATE (YYYY/MM/DD)*
 |*SECTION*
 |*LIST OF CHANGES*
-|*STATUS*|
-|===
+|*STATUS*
 
 |2018/02/27
 |Wiki
