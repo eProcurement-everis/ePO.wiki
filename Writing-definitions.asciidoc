@@ -2,7 +2,7 @@
 
 == Introduction
 
-The European Commission, through the ISA2 programme , is developing an eProcurement Ontology  (ePO). This development is being performed by the Publications Office of the European Union, helped by a Working Group composed of Member States, European Institutions and Private Sector experts.
+The European Commission, through the link:https://ec.europa.eu/isa2(ISA2) programme , is developing an link:https://joinup.ec.europa.eu/asset/eprocurementontology[eProcurement Ontology]  (ePO). This development is being performed by the Publications Office of the European Union, helped by a Working Group composed of Member States, European Institutions and Private Sector experts.
 
 An important goal of the ePO is to help reach a common understanding about the concepts used for eProcurement in the European Union (EU). With this objective in mind the the ePO Working Group is drafting a glossary where:
 . Concepts used in eProcurement in the EU are identified, and a unique term is assigned to each concept;
@@ -11,7 +11,7 @@ An important goal of the ePO is to help reach a common understanding about the c
 
 In order to help the ePO contributors in their work, the Publication Office has studied and customised existing guidelines for the formulation of terms representing the concepts and the drafting of good definitions.
  
-This document reports a summary of requirements and recommendations aiming to that purpose. They are mainly based on the ISO/IEC 11170-4:2004 — Formulation of data definitions , which in turn takes into account “ISO 704:2000, Terminology work — Principles and methods”; ISO 1087-1:2000, “Terminology work — Vocabulary — Part 1: Theory and application”; ISO/IEC 2382-1:1993, Information technology — Vocabulary — Part 1: Fundamental terms; and “ISO/IEC 11179-3:2003, Information technology — Metadata registries (MDR) — Part 3: Registry metamodel and basic attributes”. These specifications were also used by the UN/CEFACT and OASIS Technical Committees to define the concepts and document their specifications on procurement, transport and other policy areas.
+This document reports a summary of requirements and recommendations aiming to that purpose. They are mainly based on the link:http://jtc1sc32.org/free_standards.html[ISO/IEC 11170-4:2004 — Formulation of data definitions], which in turn takes into account “ISO 704:2000, Terminology work — Principles and methods”; ISO 1087-1:2000, “Terminology work — Vocabulary — Part 1: Theory and application”; ISO/IEC 2382-1:1993, Information technology — Vocabulary — Part 1: Fundamental terms; and “ISO/IEC 11179-3:2003, Information technology — Metadata registries (MDR) — Part 3: Registry metamodel and basic attributes”. These specifications were also used by the UN/CEFACT and OASIS Technical Committees to define the concepts and document their specifications on procurement, transport and other policy areas.
 
 Bear in mind that the ultimate objective of the ePO is to put forth a commonly agreed OWL ontology that will conceptualise, formally encode and make available in an open, structured and machine-readable format data about public procurement. Therefore the terms and definitions provided by the ePO Glossary are very “data-oriented” in the sense that they are used as a relevant source to develop and improve the ontology (hence the conventions like “data”and “data element” in the following sub-section).
 
@@ -30,7 +30,7 @@ Re-interpretable representation of information in a formalized manner suitable f
 
 *Data element*
 
-Unit of data for which the definition, term and permissible values are specified by means of a set of data properties or object properties, as understood in ontology modelling .
+Unit of data for which the definition, term and permissible values are specified by means of a set of data properties or object properties, as understood in ontology modelling (See link:https://www.w3.org/TR/owl-ref/[W3C OWL Reference] for further explanations.
 
 *Definition*
 
