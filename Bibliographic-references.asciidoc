@@ -14,4 +14,4 @@ We recommend you to:
 
 Click link:https://www.zotero.org/[here] to access the *Zotero* home page.
  
-Click link:here(https://www.zotero.org/groups/2096233/epo) to access the Zotero link:https://www.zotero.org/groups/2096233/epo[*ePO Group*].
+Click link:https://www.zotero.org/groups/2096233/epo[here] to access the Zotero link:https://www.zotero.org/groups/2096233/epo[*ePO Group*].
