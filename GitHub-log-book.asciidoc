@@ -5,7 +5,7 @@ This page registers the changes that the everis team introduces gradually in the
 |*DATE (YYYY/MM/DD)*
 |*SECTION*
 |*LIST OF CHANGES*
-|*STATUS*
+|*STATUS*|
 |===
 
 |2018/02/27
