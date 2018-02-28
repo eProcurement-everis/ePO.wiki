@@ -104,7 +104,7 @@ All acronyms must be expanded on the first occurrence.
 
 *Example* - “Common Procurement Vocabulary” 
 
-* Good definition: Single classification system for public procurement aimed at standardising the references used by contracting authorities and entities to describe the subject of a procurement contract (source SIMAP: https://simap.ted.europa.eu/cpv).
+* Good definition: Single classification system for public procurement aimed at standardising the references used by contracting authorities and entities to describe the subject of a procurement contract (source link:https://simap.ted.europa.eu/cpv[SIMAP]).
 
 * Poor definition: The CV used to describe the subject of a procurement contract.
 
