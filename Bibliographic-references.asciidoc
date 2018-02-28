@@ -2,7 +2,7 @@ In order to collect references and cite them in the ePO documentation the OP has
 
 All members of the Working Group are welcome to contribute to the enrichment of this bibliographic reference collection. If you are not yet a member of the Working Group and are interested in contributing proceed as follows:
 
-1. Enter the Zotero site and register as a user
+1. Enter the link:Zotero[https://www.zotero.org/] site and register as a user
 2. Request the ePO administrator to invite you to join the Zotero's ePO Group,
 3. Once you receive the invitation accept it and start contributing to the enrichment and maintenance of the ePO reference collection.
 
