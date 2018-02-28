@@ -19,7 +19,12 @@ This page registers the changes that the everis team introduces gradually in the
 
 |2018/02/28
 |Wiki
-|link:https://github.com/eProcurement-everis/ePO/wiki/Bibliographic-references[Bibliographic references] wiki page has been under in section "Specification".
+|link:https://github.com/eProcurement-everis/ePO/wiki/Bibliographic-references[Bibliographic references] wiki page has been added under section "Specification".
+|Ready for revision
+
+|2018/02/28
+|Wiki
+|link:https://github.com/eProcurement-everis/ePO/wiki/Writing-definitions[Writing definitions] wiki page has been added under section "Glossary".
 |Ready for revision
 
 {set:cellbgcolor!}
