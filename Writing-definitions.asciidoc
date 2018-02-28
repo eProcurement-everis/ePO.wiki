@@ -102,7 +102,7 @@ Exceptions to this requirement may be made if an abbreviation is commonly unders
 
 All acronyms must be expanded on the first occurrence. 
 
-Example - “Common Procurement Vocabulary” 
+*Example* - “Common Procurement Vocabulary” 
 
 * Good definition: Single classification system for public procurement aimed at standardising the references used by contracting authorities and entities to describe the subject of a procurement contract (source SIMAP: https://simap.ted.europa.eu/cpv).
 
