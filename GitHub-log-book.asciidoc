@@ -7,7 +7,7 @@ The table below records the history of changes in the different sections and wor
 |===
 |*DATE *
 |*SECTION*
-|*LIST OF CHANGES*
+|*CHANGE REQUEST*
 |*STATUS*
 |*OP_COMMENTS*
 |Completion date
