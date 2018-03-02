@@ -1,4 +1,5 @@
-This page registers the changes that the everis team introduces gradually in the everis' private Github. The objective is to track the changes that are to be notified to the OP for them to identify the novelties, review them and ultimately approve them before migrating the changes (or not) into the public WG Github.
+This page registers the modifications gradually applied to the Github. The objective is to track the changes affecting the different workspaces of the Github so its users are able to identify the novelties and review them. Thus the table below records the history of changes in the different sections and workspaces of this Github.
+
 
 [cols="4"]
 |===
