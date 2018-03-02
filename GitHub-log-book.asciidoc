@@ -10,7 +10,7 @@ The table below records the history of changes in the different sections and wor
 |*CHANGE REQUEST*
 |*STATUS*
 |*OP_COMMENTS*
-|Completion date
+|Updated
 
 |2018/02/27
 |Wiki
