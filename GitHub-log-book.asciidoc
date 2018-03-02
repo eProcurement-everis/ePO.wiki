@@ -3,17 +3,19 @@ This page registers the modifications gradually applied to the Github. The objec
 The table below records the history of changes in the different sections and workspaces of this Github.
 
 
-[cols="4"]
+[cols="5"]
 |===
 |*DATE (YYYY/MM/DD)*
 |*SECTION*
 |*LIST OF CHANGES*
 |*STATUS*
+|*OP comments*
 
 |2018/02/27
 |Wiki
 |New section on the wiki, under "Project management" named link:https://github.com/eProcurement-everis/ePO/wiki/GitHub-log-book[GitHub log book]. This page contains the changes made in the GitHub.
 |Ready for revision
+|I don't think this needs to be updated on to the public site
 
 |2018/02/27
 |Wiki
