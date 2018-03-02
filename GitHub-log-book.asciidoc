@@ -39,6 +39,7 @@ The table below records the history of changes in the different sections and wor
 |Glossary and Wiki
 |link:https://eprocurement-everis.github.io/glossary.html[Glossary] has been improved: additional information + all definitions are now captured and rendered as HTML from the Glossary spreadsheet. See also transformation stylesheets in link:https://github.com/eProcurement-everis/ePO/tree/master/02_IR_DED/xlst[v2.00/02_IR_DED/xslt].
 |Ready for revision
-|
+|I do not find the layout visually enticing in fact it is difficult to separate the information.  I would like to see a link to the DED - where can I see the DED?  I also need to be able to link to the eForms BTs
+
 {set:cellbgcolor!}
 |===
