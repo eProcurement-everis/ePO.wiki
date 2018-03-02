@@ -9,7 +9,7 @@ The table below records the history of changes in the different sections and wor
 |*SECTION*
 |*LIST OF CHANGES*
 |*STATUS*
-|*OP comments*
+|*OP_COMMENTS*
 |Completion date
 
 |2018/02/27
