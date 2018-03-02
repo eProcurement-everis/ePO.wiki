@@ -5,7 +5,7 @@ The table below records the history of changes in the different sections and wor
 
 [cols="6"]
 |===
-|*DATE (YYYY/MM/DD)*
+|*DATE *
 |*SECTION*
 |*LIST OF CHANGES*
 |*STATUS*
