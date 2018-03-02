@@ -3,36 +3,41 @@ This page registers the modifications gradually applied to the Github. The objec
 The table below records the history of changes in the different sections and workspaces of this Github.
 
 
-[cols="5"]
+[cols="6"]
 |===
 |*DATE (YYYY/MM/DD)*
 |*SECTION*
 |*LIST OF CHANGES*
 |*STATUS*
 |*OP comments*
+|Completion date
 
 |2018/02/27
 |Wiki
 |New section on the wiki, under "Project management" named link:https://github.com/eProcurement-everis/ePO/wiki/GitHub-log-book[GitHub log book]. This page contains the changes made in the GitHub.
 |Ready for revision
 |I don't think this needs to be updated on to the public site
+|
 
 |2018/02/27
 |Wiki
 |link:https://github.com/eProcurement-everis/ePO/wiki/Milestones[Milestones] wiki page has been updated to add the intermediate deadlines.
 |Ready for revision
 |Ok for publication
+|
 
 |2018/02/28
 |Wiki
 |link:https://github.com/eProcurement-everis/ePO/wiki/Bibliographic-references[Bibliographic references] wiki page has been added under section "Specification".
 |Ready for revision
 |I have tested this but the text says "contact the ePO Administrator to invite you to" and gives the eProcurement ontology email address - I do not know how to give access and although I have created a login on zotero I do not know how to access the ePO section - we need to sort out the logistics before putting this one line.
+|
 
 |2018/02/28
 |Wiki
 |link:Writing definitions wiki page has been added under section "Glossary". The link will be disabled until the revision of the document is finished.
 |Ready for revision
+|
 |
 
 |2018/03/01
@@ -40,6 +45,12 @@ The table below records the history of changes in the different sections and wor
 |link:https://eprocurement-everis.github.io/glossary.html[Glossary] has been improved: additional information + all definitions are now captured and rendered as HTML from the Glossary spreadsheet. See also transformation stylesheets in link:https://github.com/eProcurement-everis/ePO/tree/master/02_IR_DED/xlst[v2.00/02_IR_DED/xslt].
 |Ready for revision
 |I do not find the layout visually enticing in fact it is difficult to separate the information.  I would like to see a link to the DED - where can I see the DED?  I also need to be able to link to the eForms BTs
+|
 
+|2018/03/01
+|Conceptual data model
+|XMI files.
+|Please upload the XMI files on to the public folder as already done on the private
+|
 {set:cellbgcolor!}
 |===
