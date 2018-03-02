@@ -3,7 +3,7 @@
 * [EU eProcurement glossary](https://eprocurement-everis.github.io/glossary.html)
 * [Glossary management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management)
 * [Add a new glossary entry](https://github.com/eProcurement-everis/ePO/labels/glossary)
-* [Writing definitions](https://github.com/eProcurement-everis/ePO/wiki/Writing-definitions)
+* [Writing definitions]()
 
 ***
 
