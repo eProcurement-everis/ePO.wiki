@@ -1,4 +1,6 @@
-This page registers the modifications gradually applied to the Github. The objective is to track the changes affecting the different workspaces of the Github so its users are able to identify the novelties and review them. Thus the table below records the history of changes in the different sections and workspaces of this Github.
+This page registers the modifications gradually applied to the Github. The objective is to track the changes affecting the different workspaces of the Github so its users are able to identify the novelties and review them. 
+
+The table below records the history of changes in the different sections and workspaces of this Github.
 
 
 [cols="4"]
@@ -25,7 +27,7 @@ This page registers the modifications gradually applied to the Github. The objec
 
 |2018/02/28
 |Wiki
-|link:https://github.com/eProcurement-everis/ePO/wiki/Writing-definitions[Writing definitions] wiki page has been added under section "Glossary".
+|link:Writing definitions wiki page has been added under section "Glossary". The link will be disabled until the revision of the document is finished.
 |Ready for revision
 
 |2018/03/01
