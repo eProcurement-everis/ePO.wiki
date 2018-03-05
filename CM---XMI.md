@@ -1,6 +1,6 @@
 ### Conceptual data model diagram - XMI format: 
 
-The [Conceptual Data Model diagram](https://joinup.ec.europa.eu/sites/default/files/uml_v1.00.jpg) was originally produced using the Enterprise Architect tool (you can download the *.eap file from the Github source repository, [here](https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap)). 
+The [Conceptual Data Model diagram](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model) was originally produced using the Enterprise Architect tool (you can download the *.eap file from the Github source repository, [here](https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap)). 
 
 For **those who do not use Enterprise Architect but use Open Source or Freeware tools** that can work with usual standards we have exported the Conceptual Data Model diagram as an XMI v2.1. XMI stands for XML METADATA INTERCHANGE, and it is a widely used XML defining the following aspects involved in describing objects in XML:
 
