@@ -45,13 +45,13 @@ The table below records the history of changes in the different sections and wor
 |link:https://eprocurement-everis.github.io/glossary.html[Glossary] has been improved: additional information + all definitions are now captured and rendered as HTML from the Glossary spreadsheet. See also transformation stylesheets in link:https://github.com/eProcurement-everis/ePO/tree/master/02_IR_DED/xlst[v2.00/02_IR_DED/xslt].
 |Ready for revision
 |I do not find the layout visually enticing in fact it is difficult to separate the information.  I would like to see a link to the DED - where can I see the DED?  I also need to be able to link to the eForms BTs.
-|Let's discuss this on Friday 9th during the progress meeting.
+|Let's discuss this on Friday 9th during the progress meeting. We can improve the layout. Links to the Glossary and DED, plus to the resources used to generate the transformation have been aded to the page. 
 
 |2018/03/01
 |Conceptual data model
 |XMI files.
-|Ready for revision
+|Secon revision needed
 |Please upload the XMI files on to the public folder as already done on the private
-|Published.
+|@Natalie: We havent't published it yet because, the approach should always be "not to access the code directly" but to go throuhg an explanatory page. Please click on the link CM-XMI link to see how this looks like. 
 {set:cellbgcolor!}
 |===
