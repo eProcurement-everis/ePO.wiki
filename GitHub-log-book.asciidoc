@@ -5,52 +5,53 @@ The table below records the history of changes in the different sections and wor
 
 [cols="6"]
 |===
-|*DATE *
+|*DATE*
 |*SECTION*
 |*CHANGE REQUEST*
 |*STATUS*
 |*OP_COMMENTS*
-|Updated
+|*Updated*
 
 |2018/02/27
 |Wiki
 |New section on the wiki, under "Project management" named link:https://github.com/eProcurement-everis/ePO/wiki/GitHub-log-book[GitHub log book]. This page contains the changes made in the GitHub.
 |Ready for revision
 |I don't think this needs to be updated on to the public site
-|
+|Agreed, this instrument is only for internal communication with OP.
 
 |2018/02/27
 |Wiki
 |link:https://github.com/eProcurement-everis/ePO/wiki/Milestones[Milestones] wiki page has been updated to add the intermediate deadlines.
 |Ready for revision
 |Ok for publication
-|
+|Published on the WG Github wiki, section link:https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones[Milestones].
 
 |2018/02/28
 |Wiki
 |link:https://github.com/eProcurement-everis/ePO/wiki/Bibliographic-references[Bibliographic references] wiki page has been added under section "Specification".
 |Ready for revision
 |I have tested this but the text says "contact the ePO Administrator to invite you to" and gives the eProcurement ontology email address - I do not know how to give access and although I have created a login on zotero I do not know how to access the ePO section - we need to sort out the logistics before putting this one line.
-|
+|Ww wanted to explain this during the biweekly meeting: either you forward the request to us and we manage the group either you become the manager of the Zoteiro group. We can show you how to do manage this during the progress meeting (it's very easy).
 
 |2018/02/28
 |Wiki
 |link:Writing definitions wiki page has been added under section "Glossary". The link will be disabled until the revision of the document is finished.
-|Ready for revision
-|
-|
+|Ready for revision.
+|NM reviewed it and made comments.
+|Enric to apply modifications and a second quick revision by NM is to be done on Monday the 5th. March before publishing it on both Github (Proposal: as a Wiki page and as a PDF).
 
 |2018/03/01
 |Glossary and Wiki
 |link:https://eprocurement-everis.github.io/glossary.html[Glossary] has been improved: additional information + all definitions are now captured and rendered as HTML from the Glossary spreadsheet. See also transformation stylesheets in link:https://github.com/eProcurement-everis/ePO/tree/master/02_IR_DED/xlst[v2.00/02_IR_DED/xslt].
 |Ready for revision
-|I do not find the layout visually enticing in fact it is difficult to separate the information.  I would like to see a link to the DED - where can I see the DED?  I also need to be able to link to the eForms BTs
-|
+|I do not find the layout visually enticing in fact it is difficult to separate the information.  I would like to see a link to the DED - where can I see the DED?  I also need to be able to link to the eForms BTs.
+|Let's discuss this on Friday 9th during the progress meeting.
 
 |2018/03/01
 |Conceptual data model
 |XMI files.
+|Ready for revision
 |Please upload the XMI files on to the public folder as already done on the private
-|
+|Published.
 {set:cellbgcolor!}
 |===
