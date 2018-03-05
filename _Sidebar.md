@@ -30,7 +30,7 @@
 
 * [CM - Visualisation](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model)
 
-* [CM - XMI file](https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml)
+* [CM - XMI file](https://github.com/eProcurement-everis/ePO/wiki/CM---XMI)
 
 * [CM - Classes](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model#classes) 
 
