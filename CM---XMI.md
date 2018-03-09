@@ -1,4 +1,4 @@
-### Conceptual data model diagram - [XMI format](https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml): 
+### Conceptual data model diagram - [XMI format](https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml): 
 
 The [Conceptual Data Model diagram](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model) was originally produced using the Enterprise Architect tool (you can download the *.eap file from the Github source repository, [here](https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap)). 
 
@@ -10,7 +10,7 @@ For **those who do not use Enterprise Architect but use Open Source or Freeware 
 * Object identity, which allows objects to be referenced from other objects in terms of IDs and UUIDs.
 
 
-Left-click here: [**ePO Conceptual Data Model XMI file**](https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml) to open and see the XMI file from the ePO Github repository (or right-click on the link and choose "Save link as" to download the file onto your computer).
+Left-click here: [**ePO Conceptual Data Model XMI file**](https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml) to open and see the XMI file from the ePO Github repository (or right-click on the link and choose "Save link as" to download the file onto your computer).
  
 This is the file you will need to **import** from your favorite XMI-compatible tool.
 
