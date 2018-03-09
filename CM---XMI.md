@@ -1,4 +1,4 @@
-### Conceptual data model diagram - [XMI format(https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml): 
+### Conceptual data model diagram - [XMI format](https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml): 
 
 The [Conceptual Data Model diagram](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model) was originally produced using the Enterprise Architect tool (you can download the *.eap file from the Github source repository, [here](https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap)). 
 
