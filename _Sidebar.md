@@ -44,6 +44,10 @@
 
 * [Design proposals](https://github.com/eProcurement-everis/ePO/wiki/Design-Proposals)
 
+### **Working Group Meetings**
+
+* [20180223 - 4th WGM Report](https://github.com/eProcurement-everis/ePO/tree/master/08_Project_management/WGM%20Reports/4th_WGM)
+
 ### **Project management**
 
 * [Milestones](https://github.com/eProcurement-everis/ePO/wiki/Milestones)
