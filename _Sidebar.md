@@ -46,7 +46,7 @@
 
 ### **Working Group Meetings**
 
-* [20180223 - 4th WGM Report](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/WGM%20Reports/4th_WGM/Report%20on%20the%204th%20eProcurement%20WG%20meeting.htm)
+* [20180223 - 4th WGM Report](https://eprocurement-everis.github.io/WGM_Reports/4th_WGM/4th_eProcurement_WGM.htm)
 
 ### **Project management**
 
