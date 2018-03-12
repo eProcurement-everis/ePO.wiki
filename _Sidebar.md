@@ -4,7 +4,7 @@
 * [EU eProcurement glossary](https://eprocurement-everis.github.io/glossary.html)
 * [Glossary management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management)
 * [Add new terms and definitions](https://github.com/eProcurement-everis/ePO/issues/new?template=new_template.md)
-* [Improve existing terms and definitions](https://github.com/eProcurement-everis/ePO/issues/new?template=improve_template.md)
+* [Improve existing terms and definitions](https://github.com/eProcurement-everis/ePO/issues/new?template=improve_template.md&labels=glossary&title=GLOSSARY)
 * Writing definitions
 
 ***
