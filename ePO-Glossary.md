@@ -1,1 +1,0 @@
-e-Procurement Ontology Glossary
