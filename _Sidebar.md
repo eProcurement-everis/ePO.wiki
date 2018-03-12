@@ -23,6 +23,10 @@
 
 **Information requirements**
 
+* [Competency questions](https://github.com/eProcurement-everis/ePO/wiki/Competency-Questions)
+
+* [Add a new competency question](https://github.com/eProcurement-everis/ePO/wiki/Add-new-competency-question)
+
 * [Information requirements](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v2.0.0)
 
 * [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements) 
@@ -48,6 +52,10 @@
 ### **Working Group Meetings**
 
 * [20180223 - 4th WGM Report](https://eprocurement-everis.github.io/WGM_Reports/4th_WGM/4th_eProcurement_WGM.html)
+
+* 20180328 - 5th WGM Report
+* 20180427 - 6th WGM Report
+* 20180601 - 7th WGM Report
 
 ### **Project management**
 
