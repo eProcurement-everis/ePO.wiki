@@ -11,4 +11,4 @@ To propose new information requirement(s), please **submit** an issue by [**clic
 
 And then **fill the table** with your input by following the guidelines provided in the table above (second column).
 
-Find a list of issues related to this topic by [**clicking here**](https://github.com/eProcurement-everis/ePO/labels/New%20competencyQquestion). 
+Find a list of issues related to this topic by [**clicking here**](https://github.com/eProcurement-everis/ePO/labels/New%20comptency%20questio). 
