@@ -3,7 +3,8 @@
 * [ePO Glossary](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_glossary_and%20DED.ods)
 * [EU eProcurement glossary](https://eprocurement-everis.github.io/glossary.html)
 * [Glossary management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management)
-* [Add a new glossary entry](https://github.com/eProcurement-everis/ePO/labels/glossary)
+* [Add a new Glossary entry](https://github.com/eProcurement-everis/ePO/labels/glossary)
+* Modify Glossary entry
 * Writing definitions
 
 ***
