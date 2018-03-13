@@ -1,5 +1,5 @@
 ### Submit an issue:  
-To propose new information requirement(s), please **submit** an issue by [**clicking here**](https://github.com/eProcurement-everis/ePO/blob/master/ISSUE_TEMPLATE/new_competency_question_template.md). And then click on "**New issue**". 
+To propose new information requirement(s), please **submit** an issue by [**clicking here**](https://github.com/eProcurement-everis/ePO/blob/master/ISSUE_TEMPLATE/new_competency_question_template.md&labels=competency_questions&title=COMPETENCY+QUESTIONS+-). And then click on "**New issue**". 
 
 **Replace the text** of the default template (first row and first column) by the text of the table below:  
 
