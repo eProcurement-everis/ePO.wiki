@@ -12,4 +12,4 @@
 |Comments|When the new Spanish law transposing Directive 2014/24/EU be approved, PPROC have to be adapted to the new set of procedures. Also will became compulsory the contract modification notice (nowadays is perceptive only in some autonomous communities).|
 
 ### Submit an issue:
-If you want to submit any issue about use case 4, please create an issue by [clicking here](https://github.com/eprocurementontology/eprocurementontology/labels/Use%20Case%201). And then click on "New issue". 
+If you want to submit any issue about use case 4, please create an issue by [clicking here](https://github.com/eprocurementontology/eprocurementontology/labels/Use%20Case%204). And then click on "New issue". 
