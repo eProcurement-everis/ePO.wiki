@@ -18,6 +18,8 @@
 
 * [Use case 1: Transparency and monitoring](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Transparency-and-Monitoring)
 
+* [Use case 4: Analyzing e-Procurement procedures](https://github.com/eProcurement-everis/ePO/wiki/Use-case-4.-Analyzing-eProcurement-procedures)
+
 * [Bibliographic references](https://github.com/eProcurement-everis/ePO/wiki/Bibliographic-references)
 ### **Development**
 
