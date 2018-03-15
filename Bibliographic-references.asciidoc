@@ -1,17 +1,14 @@
-In order to collect references and cite them in the ePO documentation the OP has created a Zotero Group named ePO. Zotero is a free software that helps you collect, cite, and share research.
+== link:e-Procurement Ontology references[https://www.zotero.org/groups/2096233/e-procurement_ontology?]
 
-All members of the Working Group are welcome to contribute to the enrichment of this bibliographic reference collection. If you are not yet a member of the Working Group and are interested in contributing proceed as follows:
+In order to collect references and cite them in the ePO documentation the OP has created a Zotero Group named link:https://www.zotero.org/groups/2096233/e-procurement_ontology?[e-Procurement Ontology]. 
 
-1. Enter the link:https://www.zotero.org/[Zotero] site and register as a user
-2. Request the link:mailto:op-eprocurement-ontology@publications.europa.eu[ePO Administrator] to invite you to join the Zotero's ePO Group,
-3. Once you receive the invitation accept it and start contributing to the enrichment and maintenance of the ePO reference collection.
+Zotero is a free software that helps you collect, cite, and share research. You have to register as a Zotero user. Once registered you will able to access the e-Procurement Ontology references.
+
+All members of the Working Group are welcome to contribute to the enrichment of this bibliographic reference collection. 
 
 We recommend you to:
 
-1. Download the freeware stand-alone software application (download normally available from the Zotero home page) 
-2. Install the Zotero Connector as an extension of your preferred browser (see also the Zotero plugins for additional features)
+1. Download the freeware stand-alone software application (download normally available from the link:https://www.zotero.org/[Zotero home page]); 
 
+2. Install the Zotero Connector as an extension of your preferred browser (see also the Zotero plugins for additional features).
 
-Click link:https://www.zotero.org/[here] to access the *Zotero* home page.
- 
-Click link:https://www.zotero.org/groups/2096233/epo[here] to access the Zotero link:https://www.zotero.org/groups/2096233/epo[*ePO Group*].
