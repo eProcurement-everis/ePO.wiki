@@ -4,7 +4,7 @@ In order to prepare SPARQL queries and test the ontology the Working Group joint
 
 Beware that the questions are aimed to check that the objectives of the Use Cases are being reached. Therefore they have to be drafted from the perspective of the Use Cases. 
 
-In the scope of the ePO v2.0.0 we are using the link:https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Transparency-and-Monitoring[Use Case 1: transparency and monitoring] and the link:https://github.com/eprocurementontology/eprocurementontology/issues/11[Use Case from Issue #11: Analyzing procurement procedures].
+In the scope of the ePO v2.0.0 we are using link:https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Transparency-and-Monitoring[Use Case 1: transparency and monitoring] and link:https://github.com/eProcurement-everis/ePO/wiki/Use-case-4.-Analyzing-eProcurement-procedures[Use Case 4: Analyzing procurement procedures].
 
 The list below are examples of such possible competency questions drafted taking into account the objectives of those two Use Cases:
 
