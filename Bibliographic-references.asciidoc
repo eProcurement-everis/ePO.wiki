@@ -1,4 +1,4 @@
-== link:e-Procurement Ontology references[https://www.zotero.org/groups/2096233/e-procurement_ontology?]
+== link:https://www.zotero.org/groups/2096233/e-procurement_ontology?[e-Procurement Ontology references]
 
 In order to collect references and cite them in the ePO documentation the OP has created a Zotero Group named link:https://www.zotero.org/groups/2096233/e-procurement_ontology?[e-Procurement Ontology]. 
 
