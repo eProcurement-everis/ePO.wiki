@@ -2,7 +2,7 @@ This page registers the modifications gradually applied to the Github. The objec
 
 The list below records the history of changes (issues) in the different sections and workspaces of this GitHub.
 
-### Closed issues
+### Closed issues:
 
 **Bibliographic references**
 * Issue number: 16
