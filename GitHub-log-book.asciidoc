@@ -1,6 +1,6 @@
-This page registers the modifications gradually applied to the Github. The objective is to track the changes affecting the different workspaces of the Github so its users are able to identify the novelties and review them. 
+This page registers the closed issues applied to the Github. The objective is to track the changes affecting the different workspaces of the Github so its users are able to identify the novelties and review them. 
 
-The list below records the history of changes (issues) in the different sections and workspaces of this GitHub.
+The list below records the history of changes (issues) in this GitHub.
 
 ### Closed issues:
 
