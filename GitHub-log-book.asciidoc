@@ -7,36 +7,36 @@ The list below records the history of changes (issues) in the different sections
 1. **Bibliographic references**:
 * Issue number: 16
 * Close date: 20180316
-* Issue Link [here](https://github.com/eProcurement-everis/ePO/issues/16)
+* Issue Link https://github.com/eProcurement-everis/ePO/issues/16[here]
 
 2. **Minutes working group**:
 * Issue number: 12
 * Close date: 20180309
-* Issue Link [here](https://github.com/eProcurement-everis/ePO/issues/12)
+* Issue Link https://github.com/eProcurement-everis/ePO/issues/12[here]
 
 3. **New Test**:
 * Issue number: 11
 * Close date: 20180309
-* Issue Link [here](https://github.com/eProcurement-everis/ePO/issues/11)
+* Issue Link https://github.com/eProcurement-everis/ePO/issues/11[here]
 
 4. **Test**:
 * Issue number: 10
 * Close date: 20180309
-* Issue Link [here](https://github.com/eProcurement-everis/ePO/issues/10]
+* Issue Link https://github.com/eProcurement-everis/ePO/issues/10[here]
 
 5. **Competency Questions**:
 * Issue number: 11
 * Close date: 20180309
-* Issue Link [here](https://github.com/eProcurement-everis/ePO/issues/9)
+* Issue Link https://github.com/eProcurement-everis/ePO/issues/9[here]
 
 6. **GLOSSARY-Abnormally low tenders: Definition needs improvement**:
 * Issue number: 6
 * Close date: 20180218
-* Issue Link [here](https://github.com/eProcurement-everis/ePO/issues/6)
+* Issue Link https://github.com/eProcurement-everis/ePO/issues/6[here]
 
 7. **Ways of controlling whether a Buyer is a Contracting Authority or not, and vice-versa**:
 * Issue number: 3
 * Close date: 20180207
-* Issue Link [here](https://github.com/eProcurement-everis/ePO/issues/3)
+* Issue Link https://github.com/eProcurement-everis/ePO/issues/3[here]
 
 
