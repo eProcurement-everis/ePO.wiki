@@ -10,9 +10,9 @@ The list below records the history of changes (issues) in the different sections
 * Issue Link [here](https://github.com/eProcurement-everis/ePO/issues/16)
 
 **Minutes working group**
-* Issue number: 12
-* Close date: 20180309
-* Issue Link [here](https://github.com/eProcurement-everis/ePO/issues/12)
+*Issue number: 12
+*Close date: 20180309
+*Issue Link [here](https://github.com/eProcurement-everis/ePO/issues/12)
 
 **New Test**
 * Issue number: 11
