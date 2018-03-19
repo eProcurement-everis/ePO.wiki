@@ -49,7 +49,9 @@
 
 ### **Working Group Meetings**
 
-* [20180223 - 4th WGM Report](https://eprocurement-everis.github.io/WGM_Reports/4th_WGM/4th_eProcurement_WGM.html)
+* **20180223**
+** [4th WGM Report](https://eprocurement-everis.github.io/WGM_Reports/4th_WGM/4th_eProcurement_WGM.html)
+** [4th WGM Presentation]()
 
 * 20180328 - 5th WGM Report
 * 20180427 - 6th WGM Report
