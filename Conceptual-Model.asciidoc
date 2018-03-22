@@ -18,20 +18,94 @@ The subsections below provide further details on key Classes of the ePO and abou
 
 == Classes
 
-=== Procuring Entity
+=== ePO Overall
+.ePO Overall
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/ePO%20-%20Overall.png[ePO Overall, align="center"]
 
-.ePO Conceptual Data Model, overview
-image::https://eprocurement-everis.github.io/images/CM_ProcuringEntity.png[Procuring Entity, overview, align="center"]
+=== Accelerated Procedure
+.ePO Accelerated Procedure
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Accelerated%20Procedure.png[Procuring Entity, overview, align="center"]
+
+=== Access Tool
+.ePO Access Tool
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Access%20Tool.png[Access Tool, align="center"]
+
+=== Buyer
+.ePO Buyer
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Buyer.png[Buyer, align="center"]
+
+=== Criterion
+.ePO Criterion
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Criterion.png[Criterion, align="center"]
+
+=== Criterion Property
+.ePO Criterion Property
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/CriterionProperty.png[Criterion Property, align="center"]
 
 === Economic Operator
 .Economic Operator
-image::https://eprocurement-everis.github.io/images/CM_EconomicOperator.png[Economic Operator, overview, align="center"]
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Economic%20Operator.png[Economic Operator, align="center"] 
+
+=== Evaluation Process
+.ePO Evaluation Process
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Evaluation%20Process.png[Evaluation Process, align="center"] 
 
 === Lot
-.Lot
-image::https://eprocurement-everis.github.io/images/CM_Lots.png[Lot, align="center"]
+.ePO Lot
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Lot.png[Lot, align="center"]
 
-=== Criterion
-.Criterion
-image::https://eprocurement-everis.github.io/images/CM_Criterion.png[Criterion, align="center"]
+=== Party
+.ePO Party
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Party.png[Party, align="center"]
 
+=== Procurement Procedure
+.ePO Procurement Procedure
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procurement%20Procedure.png[Procurement Procedure, align="center"]
+
+=== Procurement Project
+.ePO Procurement Project
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procurement%20Project.png[Procurement Project, align="center"]
+
+=== Procuring Documents
+.ePO Procuring Documents
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procuring%20Documents.png[Procuring Documents, align="center"]
+
+=== Procuring Entity
+.ePO Procuring Entity
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procuring%20Entity.png[Procuring Entity, align="center"]
+
+=== Property Group
+.ePO Property Group
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/PropertyGroup.png[Property Group, align="center"]
+
+=== Purpose
+.ePO Purpose
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Purpose.png[Purpose, align="center"]
+
+=== Submission Process
+.ePO Submission Process
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Submission%20Process.png[Submission Process, align="center"]
+
+=== Technique
+.ePO Technique
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Technique.png[Technique, align="center"]
+
+=== Tender
+.ePO Tender
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Tender.png[Tender, align="center"]
+
+=== Tendering Criterion
+.ePO Tendering Criterion
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Tendering%20Criterion.png[Tendering Criterion, align="center"]
+
+=== Tendering Criterion Group
+.ePO Tendering  Criterion Group
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Tendering%20Criterion%20Group.png[Tendering Criterion Group, align="center"]
+
+=== Tendering Process
+.ePO Tendering Process
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Tendering%20Process.png[Tendering Process, align="center"]
+
+=== Tendering Terms
+.ePO Tendering Terms
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Tendering%20Terms.png[Tendering Terms, align="center"]
