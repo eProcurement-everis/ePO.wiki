@@ -38,7 +38,7 @@
 
 * [CM - XMI file](https://github.com/eProcurement-everis/ePO/wiki/CM---XMI)
 
-* [CM - Classes and attributes](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model#classes) 
+* [CM - Classes and properties](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model#classes) 
 
 **OWL** 
 
