@@ -50,13 +50,13 @@
 
 * [Workflow](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ePO_PoC.png)
 
+* [Competency Questions Methodology](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/WayforwardCompetencyQuestions.pdf)
+
 * [Competency questions](https://github.com/eProcurement-everis/ePO/wiki/Competency-Questions)
 
 * [Improve a competency question]()
 
 * [Add a new competency question](https://github.com/eProcurement-everis/ePO/wiki/Add-new-competency-question)
-
-* [Competency Questions Methodology]()
 
 ### **Working Group Meetings**
 
