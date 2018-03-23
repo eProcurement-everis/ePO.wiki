@@ -21,6 +21,8 @@
 * [Use case 4: Analyzing e-Procurement procedures](https://github.com/eProcurement-everis/ePO/wiki/Use-case-4.-Analyzing-eProcurement-procedures)
 
 * [Bibliographic references](https://github.com/eProcurement-everis/ePO/wiki/Bibliographic-references)
+	* [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
+	
 ### **Development**
 
 **Information requirements**
@@ -70,8 +72,6 @@
 * [Results](https://github.com/eProcurement-everis/ePO/wiki/Results)
 
 * Technical resources
-
-* [Bibliography](https://www.zotero.org/groups/2096233/e-procurement_ontology)
 
 ***
 
