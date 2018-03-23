@@ -28,10 +28,6 @@
 
 **Information requirements**
 
-* [Competency questions](https://github.com/eProcurement-everis/ePO/wiki/Competency-Questions)
-
-* [Add a new competency question](https://github.com/eProcurement-everis/ePO/wiki/Add-new-competency-question)
-
 * [Information requirements](https://github.com/eProcurement-everis/ePO/wiki/Information-Requirements-v2.0.0)
 
 * [Add a new information requirement](https://github.com/eProcurement-everis/ePO/wiki/Add-new-information-requirements) 
@@ -49,6 +45,18 @@
 * [OWL-TTL](https://github.com/eProcurement-everis/ePO/blob/master/05_Implementation/ttl/ePOv2.0.0.ttl)
 
 * SPARQL End-point
+
+**Proof of Concept** 
+
+* [Workflow](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/ePO_PoC.png)
+
+* [Competency questions](https://github.com/eProcurement-everis/ePO/wiki/Competency-Questions)
+
+* [Improve a competency question]()
+
+* [Add a new competency question](https://github.com/eProcurement-everis/ePO/wiki/Add-new-competency-question)
+
+* [Competency Questions Methodology]()
 
 ### **Working Group Meetings**
 
