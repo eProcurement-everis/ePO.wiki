@@ -71,7 +71,7 @@
 
 * Technical resources
 
-* Bibliography
+* [Bibliography](https://www.zotero.org/groups/2096233/e-procurement_ontology)
 
 ***
 
