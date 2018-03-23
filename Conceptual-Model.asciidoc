@@ -1,6 +1,6 @@
 The figure below provides an general view of the Classes and relations of the ePO v2.0.0 Ontology. Keep in mind that for this version the focus was put on e-Notification and e-Access.   
 
-The conceptual data model is available both as an link:https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml[XMI format - version 2.1] and link:https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap[Enterprise Architect] project file.
+The conceptual data model is available both as an link:https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml[XMI format - version 2.1] and link:https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap[Enterprise Architect] project file.
 
 == Overview
 
