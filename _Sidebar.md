@@ -54,9 +54,9 @@
 
 * [Competency questions](https://github.com/eProcurement-everis/ePO/wiki/Competency-Questions)
 
-* [Improve a competency question](https://github.com/eProcurement-everis/ePO/issues/new?template=improve_comp_question_template.md&labels=competency_question&title=Competency+Question+-)
+* [Improve a competency question](https://github.com/eProcurement-everis/ePO/issues/new?template=improve_comp_question_template.md&labels=competency_questions&title=Competency+Question+-)
 
-* [Add a new competency question](https://github.com/eProcurement-everis/ePO/issues/new?template=new_competency_question_template.md&labels=competency_question&title=Competency+Question+-)
+* [Add a new competency question](https://github.com/eProcurement-everis/ePO/issues/new?template=new_competency_question_template.md&labels=competency_questions&title=Competency+Question+-)
 
 ### **Working Group Meetings**
 
