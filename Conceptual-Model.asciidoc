@@ -16,7 +16,7 @@ image::https://eprocurement-everis.github.io/images/ConceptualModel_Overview_Det
 
 The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies.
 
-== Classes
+== Classes and properties
 
 === ePO Overall
 .ePO Overall
