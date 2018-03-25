@@ -87,4 +87,4 @@ image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_de
 === Procurement Documents
 
 .Procurement Documents
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procurement Documents.png[Procurement Documents, align="center"]
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procurement_Documents.png[Procurement Documents, align="center"]
