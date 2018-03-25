@@ -5,5 +5,5 @@ image::https://github.com/eProcurement-everis/ePO/blob/master/05_Implementation/
 *Very next intermediate deadlines*:
 
 * *9th of March*: 
-. First revision of the Glossary by the Working Group. New concepts and modifications will be based on this first revision. After discussion in the Wiki issues, OP  will consolidate the final decisions in link:https://eprocurementontology.github.io/Glossary.html[the ePO Glossary].
+. First revision of the Glossary by the Working Group. New concepts and modifications will be based on this first revision. After discussion in the Wiki issues, OP  will consolidate the final decisions in link:https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_glossary_and%20DED.xlsx[the ePO Glossary].
 . The OP delivers the sample competency questions, based on that, the WG is able to produce their own competency questions by the next working group meeting (28th of March).
