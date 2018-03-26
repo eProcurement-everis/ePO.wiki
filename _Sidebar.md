@@ -33,9 +33,9 @@
 
 * [CM - Visualisation](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model)
 
-* [CM - Images](https://github.com/eProcurement-everis/ePO/tree/master/03_Analysis_and_design/EA-Conceptual%20Model/img)
+* [CM - Classes and properties](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model#classes-and-properties)
 
-* [CM - Classes and properties](https://github.com/eProcurement-everis/ePO/wiki/Conceptual-Model#classes-and-properties) 
+* [CM - Images](https://github.com/eProcurement-everis/ePO/tree/master/03_Analysis_and_design/EA-Conceptual%20Model/img) 
 
 * [CM - XMI file](https://github.com/eProcurement-everis/ePO/wiki/CM---XMI)
 
