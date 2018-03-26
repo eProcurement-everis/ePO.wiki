@@ -10,7 +10,7 @@ If you are not yet a member of the Working Group, you must first register as suc
 
 ## How to improve a concept
 
-1. Open the [Glossary](https://eprocurement-everis.github.io/Glossary.html) in a new window;
+1. Open the [Glossary](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_glossary_and%20DED.xlsx) in a new window;
 2. Search for the concept you want to improve in the Glossary; e.g. "Abnormally low tenders"
 3. Copy the text of the entry ("Abnormally low tenders"). Now you have it in the clipboard;
 4. Go the GitHub [Issues](https://github.com/eProcurement-everis/ePO/issues) and create a new Issue;
@@ -69,7 +69,7 @@ To discuss about definition changes or new entries requests search for the issue
 
 ## Maintenance of the ePO Glossary final version
 
-The final decisions will be gathered in the [ePO Glossary spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_DataEntryDictionary.xlsx) (tab _"ePO Dictionary"_ of the spread-sheet).
+The final decisions will be gathered in the [ePO Glossary spread-sheet](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_glossary_and%20DED.xlsx) (tab _"ePO-DED"_ of the spread-sheet).
 
 The ePO team in charge of the development and maintenance of the Ontology, and only them, will regularly peruse all the closed issues and will ensure that the entries in the ePO Glossary spread-sheet are correct and up to the date.
 
