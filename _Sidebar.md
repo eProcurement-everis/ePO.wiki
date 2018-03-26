@@ -20,9 +20,6 @@
 * [Use case 1: Transparency and monitoring](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Transparency-and-Monitoring)
 
 * [Use case 4: Analyzing e-Procurement procedures](https://github.com/eProcurement-everis/ePO/wiki/Use-case-4.-Analyzing-eProcurement-procedures)
-
-* [Bibliographic references](https://github.com/eProcurement-everis/ePO/wiki/Bibliographic-references)
-	* [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
 	
 ### **Development**
 
@@ -76,6 +73,8 @@
 * [Methodology](https://github.com/eProcurement-everis/ePO/wiki/Methodology)
 
 * [Tools](https://github.com/eProcurement-everis/ePO/wiki/Tools)
+
+* [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
 
 * [Results](https://github.com/eProcurement-everis/ePO/wiki/Results)
 
