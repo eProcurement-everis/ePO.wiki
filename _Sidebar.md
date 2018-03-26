@@ -76,7 +76,7 @@
 
 * [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
 
-* [Results](https://github.com/eProcurement-everis/ePO/wiki/Results)
+* Results
 
 * Technical resources
 
