@@ -4,7 +4,7 @@ This version 2.0.0 of the ePO takes the following inputs for the elicitation of 
 
 1. The _**Use Case 1 defined in version 1.00**_, [Data Journalism](https://github.com/eProcurement-everis/ePO/wiki/Use-case-1.-Data-journalism); and
 2. The _**Standards, business needs and Legislation**_ studied in the previous versions, plus the most recent developments;
-3. The _**EU eProcurement Glossary**_, maintained by the ePO Working group; see [Glossary](https://eprocurement-everis.github.io/Glossary.html) and [Glossary Management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management).
+3. The _**EU eProcurement Glossary**_, maintained by the ePO Working group; see [Glossary](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_glossary_and%20DED.xlsx) and [Glossary Management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management).
 
 ![Information Requirements and DED](https://github.com/eProcurement-everis/eProcurement-everis.github.io/blob/master/images/InformationRequirementsAndDED.png)
 
