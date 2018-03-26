@@ -4,6 +4,15 @@ image::https://github.com/eProcurement-everis/ePO/blob/master/05_Implementation/
 
 *Very next intermediate deadlines*:
 
-* *9th of March*: 
+* *19th of April*: 
+. Second draft Conceptual Data Model available for revision by WG.
+. First versión of PoC  available for revisión by WG.
+
+* *26th of April*: 
+. PoC final report available for comments by WG.
+
+*Previous deadlines*:
+
+* *19th of April*: 
 . First revision of the Glossary by the Working Group. New concepts and modifications will be based on this first revision. After discussion in the Wiki issues, OP  will consolidate the final decisions in link:https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_glossary_and%20DED.xlsx[the ePO Glossary].
 . The OP delivers the sample competency questions, based on that, the WG is able to produce their own competency questions by the next working group meeting (28th of March).
