@@ -19,6 +19,12 @@ The subsections below provide further details on key Classes of the ePO and abou
 .Procurement Project
 image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procurement_Project.png[Procurement Project, align="center"]
 
+=== Procurement Project v2
+
+.Procurement Project v2 (simplified)
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procurement_Project_v2.png[Procurement Project, align="center"]
+
+
 === Procurement Procedure
 
 .Procurement Procedure
