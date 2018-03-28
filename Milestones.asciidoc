@@ -8,9 +8,6 @@ image::https://github.com/eProcurement-everis/ePO/blob/master/08_Project_managem
 . Second draft Conceptual Data Model available for revision by WG.
 . First version of PoC available for revision by WG.
 
-* *26th of April*: 
-. PoC final report available for comments by WG.
-
 *Previous deadlines*:
 
 * *9th of March*: 
