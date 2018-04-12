@@ -1,7 +1,7 @@
 ## **Glossary**  
 
 * [ePO Glossary (spread-sheet)](https://github.com/eProcurement-everis/ePO/blob/master/02_IR_DED/eProcurement_glossary_and%20DED.xlsx)
-* [ePO glossary](https://eprocurement-everis.github.io/glossary.html)
+* [ePO glossary](https://github.com/eProcurement-everis/ePO/wiki/eProcurement-Glossary)
 * [Glossary management](https://github.com/eProcurement-everis/ePO/wiki/Glossary-Management)
 * [Improve term and definition](https://github.com/eProcurement-everis/ePO/issues/new?template=improve_template.md&labels=glossary&title=GLOSSARY+-)
 * [Add new term and definition](https://github.com/eProcurement-everis/ePO/issues/new?template=new_term_template.md&labels=glossary&title=GLOSSARY+-)
