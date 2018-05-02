@@ -56,16 +56,17 @@
 
 ### **Working Group Meetings**
 
+* 20180601 - 7th WGM Report
+
+* 20180427 - 6th WGM Report
+
+* **20180328**
+	* [5th WGM Report](https://eprocurement-everis.github.io/WGM_Reports/5th_WGM/5th_eProcurement_WGM.html)
+	* [5th WGM Presentation](https://github.com/eProcurement-everis/ePO/blob/master/08_Project_management/WGM%20Reports/5th_WGM/AO10649_ePO_WGM5_20180328.pdf)
+
 * **20180223**
 	* [4th WGM Report](https://eprocurement-everis.github.io/WGM_Reports/4th_WGM/4th_eProcurement_WGM.html)
 	* [4th WGM Presentation](https://github.com/eProcurement-everis/ePO/blob/master/08_Project_management/WGM%20Reports/4th_WGM/AO10649_ePO_WGM4_20180223_v1_4.pdf)
-
-* **20180328**
-	* 5th WGM Report
-	* [5th WGM Presentation](https://github.com/eProcurement-everis/ePO/blob/master/08_Project_management/WGM%20Reports/5th_WGM/AO10649_ePO_WGM5_20180328.pdf)
-
-* 20180427 - 6th WGM Report
-* 20180601 - 7th WGM Report
 
 ### **Project management**
 
