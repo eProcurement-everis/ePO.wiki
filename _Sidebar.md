@@ -56,9 +56,9 @@
 
 ### **Working Group Meetings**
 
-* 20180601 - 7th WGM Report
+* 20180614 - 7th WGM Report
 
-* 20180427 - 6th WGM Report
+* 20180516 - 6th WGM Report
 
 * **20180328**
 	* [5th WGM Report](https://eprocurement-everis.github.io/WGM_Reports/5th_WGM/5th_eProcurement_WGM.html)
