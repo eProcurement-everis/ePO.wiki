@@ -1,3 +1,3 @@
 The figure below shows the main milestones of ePO development and the current status:
 
-image::https://github.com/eProcurement-everis/ePO/blob/master/08_Project_management/Timeline.png[ePO Timeline, overview, width="900", align="center"]
+image::https://github.com/eProcurement-everis/ePO/blob/master/08_Project_management/Timeline.png[ePO Timeline, overview, width="1000", align="center"]
