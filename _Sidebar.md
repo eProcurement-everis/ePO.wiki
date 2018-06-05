@@ -58,7 +58,9 @@
 
 * 20180614 - 7th WGM Report
 
-* 20180516 - 6th WGM Report
+* **20180516**
+	* [6th WGM Report](https://eprocurement-everis.github.io/WGM_Reports/6th_WGM/6th_eProcurement_WGM.html)
+	* [6th WGM Presentation](https://github.com/eProcurement-everis/ePO/blob/master/08_Project_management/WGM%20Reports/6th_WGM/AO10649_ePO_WGM6_20180516.pdf)
 
 * **20180328**
 	* [5th WGM Report](https://eprocurement-everis.github.io/WGM_Reports/5th_WGM/5th_eProcurement_WGM.html)
