@@ -2,95 +2,81 @@ The figure below provides an general view of the Classes and relations of the eP
 
 The conceptual data model is available both as an link:https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml[XMI format - version 2.1] and link:https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap[Enterprise Architect] project file.
 
-== Overview
-
-.ePO Conceptual Data Model, overview
-The figure below shows a high-level view of the ePO Conceptual Data Model. For details on the inner classes and properties see further below in this same page.
-
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/ePO_Overview.png[ePO Conceptual Data Model, overview, align="center"]
-
-The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies.
+The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies. Furthermore, a brief description for each model is provided in order to make it more understandable.
 
 
 == Classes and properties
 
-=== Procurement Project
-
-.Procurement Project
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procurement_Project.png[Procurement Project, align="center"]
-
-=== Procurement Project v2
-
-.Procurement Project v2 (simplified)
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procurement_Project_v2.png[Procurement Project, align="center"]
-
-
-=== Procurement Procedure
-
-.Procurement Procedure
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procurement_Procedure.png[Procurement Procedure, align="center"]
-
-=== Accelerated Procedure
-
-.Accelerated Procedure
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Accelerated_Procedure.png[Accelerated Procedure, align="center"]
-
 === Procuring Entity
 
 .Procuring Entity
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procuring_Entity.png[Procuring Entity, align="center"]
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procuring_Entity.jpg[Procuring Entity, align="center"]
+
+1. In any Procurement Procedure, there is at least one Procuring Entity;
+
+2. Procuring Entities are “Organizations”, appropriately identified and described (IDs, Names, Addresses, Contact Points, etc.);
+
+3. Depending on its nature and main activity a Procuring Entity may be identified simply as a Contracting Authority (general procurement) or as a Contracting Entity pursuing the procurement of gas and heat, electricity, water, transport services, ports and airports, postal services and extraction of oil and gas and exploration for, or extraction of, coal or other solid fuels. A Contracting Entity may in turn be a Contracting Authority, a Public Undertaking or entities with special or exclusive rights (Procuring Entity Type code list);
+
+4. For some Procurement Procedures, a Procuring Entity can join other Procuring Entities (Joint Procurement)
+
+5. In these cases, the Procuring Entities participating in the Joint Procurement may adopt one role (Procuring Entity Role Type code list), e.g. the lead of the group.
+
+6. Procuring Entities are in general responsible for the management of the procurement procedure and the management of the purchase, but this is not always the case as the purchase  may be relied on another Procuring Entity (see property "buys through" and code list "Procuring Entity Role Type").
 
 === Economic Operator
 
 .Economic Operator
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Economic_Operator.png[Economic Operator, align="center"]
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Economic_Operator.jpg[Economic Operator, align="center"]
 
-=== Buyer
+1. One Economic Operator is either the Tenderer (the submitter of the Tender) or the Winner of the contract.
 
-.Buyer
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Buyer.png[Buyer, align="center"]
+2. When the Economic Operators are members of a group ("group of"), they play different roles, e.g. Consortia, Joint ventures, Undertaking (EO Group code type).
 
-=== Lots
+3. One Economic Operator may rely on 3rd parties; e.g. Economic Operator subcontracts other Economic Operators.
 
-.Lots
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Lot.png[Lots, align="center"]
+4. Economic Operators may be pre-qualified in a national Pre-Qualification System (PQS), which is an “Organization”.
 
-=== Criterion
+5. When guarantees are required by the Procuring Entity, Economic Operators may have to provide Financial Account (e.g. a bank account data).
 
-.Criterion (abstract layer)
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Criterion.png[Criterion, align="center"]
-
-=== Tendering Criterion
-
-.Tendering Criterion
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Tendering_Criterion.png[Tendering Criterion, align="center"]
-
-=== Tendering Terms
-
-.Tendering Terms
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Tendering_Terms.png[Tendering Terms, align="center"]
-
-=== Tendering Process
+=== Tender
 
 .Tendering Process
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Tendering_Process.png[Tendering Process, align="center"]
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Tender.jpg[Tender, align="center"]
 
-=== Evaluation Process
+1. The term Economic Operators can refer to a sole Economic Operator or to a group of Economic Operators (Economic Operator Group), e.g. Consortium, Joint Venture, other. See ePO Glossary for more details.
 
-.Evaluation Process
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Evaluation_Process.png[Evaluation Process, align="center"]
+2. Tenders are submitted by Tenderers, who are Economic Operators.
 
-=== Submission Process
+3. One Tender may attach one or more "Tender Documents" (e.g. the Financial Tender, the Technical Tender, Technical annexes and specifications, etc.; see the Diagram "Documents");
 
-.Submission Process
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Submission_Process.png[Submission Process, align="center"]
+4. In Procurement Procedures divided into Lots, one Economic Operator may present one Tender that specifies to which Lots it applies.
 
-=== Technique
-
-.Technique
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Technique.png[Technique, align="center"]
-
-=== Procurement Documents
+=== Documents
 
 .Procurement Documents
-image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Procurement_Documents.png[Procurement Documents, align="center"]
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/Documents.jpg[Documents, align="center"]
+
+1. Any Document can be seen as particular expression and manifestation of a Work, as defined in the IFLA Library Reference Model (LRM). Thus a Notice, for example, could be a "Work" expressed in French and received as an XML file (i.e. manifested as an XML). See IFLA LRM ontology for more details.
+
+2. The ePO sees Documents as aggregators of the business domain data. In other words, the content of a Document are individuals that exist in the data graphs. A such (aggregators of individuals) they are ideal artifacts for the interoperability.
+
+3. In the scope of the e-Notification and e-Access time, we can identify "Procurement Documents", whilst during the e-Submission, the Tenderer prepares and sends "Tender Documents".
+
+4. Procurement Documents are prepared by the Procuring Entity and are always particular to a Procurement Procedure.
+
+5. The very first activity in a Procurement Procedure consist in issuing Calls for Competition, which are typically notified through Prior Information Notices (PIN) or Contract Notices (CN).
+
+6. Three main groups of Notices can be distinguished: Prior Information Notice (and variants of it), Contract Notice and Contract Award Notice.
+
+7. Beware that Prior Information Notices are drafted prior to the existence of the Procurement Procedure and in some cases may refer to more than one Procurement Procedure.
+
+8. Thus Prior Information Notices (PIN) announce Procurement Projects. Because at PIN publication the Procurement Procedures do not exist yet, the PINs normally cannot refer to one or more Procurement Procedures.
+
+9. Contract Notices (CN) announce the initiation of Procurement Procedures. If the CN follows a PIN previously published, the CN should refer to that PIN.
+
+10. Contract Award Notices (CAN) in turn announce the resolution about the awarding of the Contract(s). They should always refer to the Contract Notice previously published.
+
+11. In restricted procedures the need of limiting the number of candidates to a short list may appear and for these cases Invitations to Tender are forward to each one of the candidates. Candidates interested in participating may submit a Request for Participation. The Invitation to Tender may refer to the Notices previously published in the context of the Procurement Procedure.
+
+12. At tendering time, the Tenderer submits its own Tender Documents, which normally encompass a Financial Tender and a Technical Tender among other possible annexes and additional documents.
